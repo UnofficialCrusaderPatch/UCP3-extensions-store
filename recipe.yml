@@ -972,6 +972,6 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: ae01700432094d3f009627b06a3210fd56548e8c
+          github-sha: e18e054920cb0731e38fe1a1c8de18ba7af727c0
           github-tag: main
           location: full-minimap
