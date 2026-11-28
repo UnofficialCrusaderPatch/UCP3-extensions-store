@@ -971,7 +971,7 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-full-minimap
-          github-sha: 021471cd4fa8c41506fd94ef643a5abe251c0642
-          github-tag: master
-          location: module
+          url: Krarilotus/ucp3-fixes
+          github-sha: ae01700432094d3f009627b06a3210fd56548e8c
+          github-tag: main
+          location: full-minimap
