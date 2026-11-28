@@ -964,3 +964,14 @@ extensions:
           url: Krarilotus/extension-custom-hotkeys
           github-sha: 6f5686e2b29cc15c54daf81c991559c66c9fe326
           github-tag: main
+    - definition:
+        name: full-minimap
+        version: 1.0.0
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-full-minimap
+          github-sha: 021471cd4fa8c41506fd94ef643a5abe251c0642
+          github-tag: master
+          location: module
