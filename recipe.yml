@@ -615,7 +615,7 @@ extensions:
           github-tag: main
           location: build-over-workers
     - definition:
-        name: ucp-autoclick
+        name: autoclicker
         version: 1.0.1
         type: module
       contents:
