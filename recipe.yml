@@ -8,7 +8,7 @@ frontend:
 framework:
   version: =3.0.8
   github-tag: "v3.0.8"
-  github-sha: ~
+  github-sha: 284b396b82d70302852eeffe3cb54622ca5b14b7
 # When this store was created
 timestamp: ~
 # Which certificate signed the modules in this store
@@ -220,24 +220,24 @@ extensions:
           github-tag: main
     - definition:
         name: ConqueringEurope
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/ConqueringEurope_-Stronghold1_textures-
-          github-sha: fb703ff23c4f05b761fbc3dc0dcdaab108d8ff3f
-          github-tag: main
+          url: Krarilotus/ConqueringEurope_-Stronghold1_textures-
+          github-sha: 5125cee3430756cfe2ec88a08b8acc813b6044e6
+          github-tag: ucp3-integration
     - definition:
         name: ConqueringArabia
-        version: 1.0.3
+        version: 1.0.4
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/ConqueringArabia_-fixed_updated_StrongholdCrusader_texture-
-          github-sha: 3c2151faa083d29875c4b65b5213f75224f0fb58
-          github-tag: main
+          url: Krarilotus/ConqueringArabia_-fixed_updated_StrongholdCrusader_texture-
+          github-sha: 03bd9cc1102e8798cce85462fac1f2e1f1cdac5a
+          github-tag: ucp3-integration
     - definition:
         name: Kirito-Kun
         version: 1.0.0
@@ -449,13 +449,13 @@ extensions:
           location: ucp3-fixes
     - definition:
         name: ucp3-fixes
-        version: 0.2.1
+        version: 0.2.4
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 46988272c1aebe1e499da24313b53f5e201388e5
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: ucp3-fixes
     - definition:
@@ -466,7 +466,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 46988272c1aebe1e499da24313b53f5e201388e5
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: scenario-settings-fix
     - definition:
@@ -477,7 +477,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: ucp3-basics
     - definition:
@@ -488,7 +488,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: ucp3-basics-fixes
     - definition:
@@ -499,7 +499,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: ucp3-recommended
 # Modules
@@ -527,13 +527,13 @@ extensions:
           location: aiv-troops-behaviour
     - definition:
         name: aiv-troops-behaviour
-        version: 0.3.0
+        version: 0.3.3
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: aiv-troops-behaviour
     - definition:
@@ -550,129 +550,129 @@ extensions:
     # From 0.2.0 on, Hop Farm Counting Fix (by Daniel Fleger) is published from Krarilotus/ucp3-fixes; 0.1.2 stays from DanielFleger/ucp3-fixes.
     - definition:
         name: hopfarm-limit-fix
-        version: 0.2.0
+        version: 0.2.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: hopfarm-limit-fix
     - definition:
         name: worker-delivery-fix
-        version: 0.2.0
+        version: 0.2.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: worker-delivery-fix
     - definition:
         name: gatehouse-capture-fix
-        version: 0.2.0
+        version: 0.2.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: gatehouse-capture-fix
     - definition:
         name: hunter-targeting-fix
-        version: 0.2.0
+        version: 0.2.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: hunter-targeting-fix
     - definition:
         name: fixed-engineers
-        version: 0.3.0
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
-          github-tag: main
-          location: fixed-engineers
-    - definition:
-        name: build-over-workers
-        version: 1.1.0
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
-          github-tag: main
-          location: build-over-workers
-    - definition:
-        name: autoclicker
-        version: 1.0.1
-        type: module
-      contents:
-        source:
-          method: github
-          url: americanpotato/ucp-autoclick
-          github-sha: a4ecab44c79bdc9f7d387746e235db9d7be57091
-          github-tag: main
-    - definition:
-        name: aiSwapper
-        version: 1.3.0
-        type: module
-      contents:
-        source:
-          method: github
-          url: UnofficialCrusaderPatch/extension-aiSwapper
-          github-sha: 7ab40c05c0b4250f66733645d5e6fabbe036e491
-          github-tag: main
-    - definition:
-        name: aicloader
-        version: 1.1.2
-        type: module
-      contents:
-        source:
-          method: github
-          url: UnofficialCrusaderPatch/extension-aicloader
-          github-sha: b4942485293b308ddb54e8a8ab93743b36d6a79b
-          github-tag: main
-    - definition:
-        name: aivloader
-        version: 1.0.0
-        type: module
-      contents:
-        source:
-          method: github
-          url: UnofficialCrusaderPatch/extension-aivloader
-          github-sha: e5afeb5771b813cf1f594806f16b53c1c3d476c5
-          github-tag: main
-    - definition:
-        name: files
-        version: 1.3.0
-        type: module
-      contents:
-        source:
-          method: github
-          url: UnofficialCrusaderPatch/extension-files
-          github-sha: 8e48fe8b53dbb85a7672e4d36744163fc266a5a3
-          github-tag: main
-    - definition:
-        name: gmResourceModifier
         version: 0.3.1
         type: module
       contents:
         source:
           method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
+          github-tag: main
+          location: fixed-engineers
+    - definition:
+        name: build-over-workers
+        version: 1.1.1
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
+          github-tag: main
+          location: build-over-workers
+    - definition:
+        name: autoclicker
+        version: 1.0.2
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-autoclick
+          github-sha: eef82cacb01fa6debdfd71646a744bd7488d6b4a
+          github-tag: preview/gui-1.0.17-discovery-autoclicker
+    - definition:
+        name: aiSwapper
+        version: 1.5.0
+        type: module
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-aiSwapper
+          github-sha: dd7ff2418cde14e2818032de61d2eccd13a452d4
+          github-tag: main
+    - definition:
+        name: aicloader
+        version: 1.1.10
+        type: module
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-aicloader
+          github-sha: 4c2546480d166e6f76201abc348c636a8ead49ce
+          github-tag: main
+    - definition:
+        name: aivloader
+        version: 1.1.0
+        type: module
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-aivloader
+          github-sha: 1356bb739992fd6ff85cb3b4f15b775eda24bbda
+          github-tag: main
+    - definition:
+        name: files
+        version: 1.5.1
+        type: module
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-files
+          github-sha: 3c22dccf4e8f8fbc8e2293bc09d1b3d49148d105
+          github-tag: development
+    - definition:
+        name: gmResourceModifier
+        version: 0.3.2
+        type: module
+      contents:
+        source:
+          method: github
           url: UnofficialCrusaderPatch/ucp_gmResourceModifier
-          github-sha: 27d4af01f7385e228fc3b30e5908f83973654c3a
+          github-sha: 654219145c16d86a66364b30bd6c4a6b7ef249b5
           github-tag: main
     - definition:
         name: gmResourceModifier
@@ -691,9 +691,10 @@ extensions:
       contents:
         source:
           method: github
-          url: TheRedDaemon/ucp_graphicsApiReplacer
-          github-sha: f180062e10622900f684c3de7f76e37dcbdcf304
-          github-tag: main
+          url: Krarilotus/ucp_graphicsApiReplacer
+          github-sha: 1c677ccd715bae33abc0f9d66550821049304b7c
+          github-tag: perf/contiguous-frame-copy
+          rebuild-on-source-change: true
     - definition:
         name: interface-visual-fixes
         version: 0.1.5
@@ -735,13 +736,13 @@ extensions:
           rebuild-on-source-change: true
     - definition:
         name: interface-visual-fixes
-        version: 0.2.0
+        version: 0.2.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-interface-visual-fixes
-          github-sha: 1a40f8b874fbed14ab5a8735d36665a9a61f5cd6
+          github-sha: 7b2516b9c2e1d3ed6d083ac6bf8c16e94fce9382
           github-tag: main
     - definition:
         name: maploader
@@ -755,24 +756,24 @@ extensions:
           github-tag: main
     - definition:
         name: startResources
-        version: 1.0.2
+        version: 1.0.3
         type: module
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-startResources
-          github-sha: d1f5328d4b17d36a523e6108610a079aeb40282f
+          url: gynt/ucp-extension-startResources
+          github-sha: 66f0504caee7a0a4415874ca16bba351bcd51913
           github-tag: main
     - definition:
         name: textResourceModifier
-        version: 0.3.1
+        version: 0.3.2
         type: module
       contents:
         source:
           method: github
           url: UnofficialCrusaderPatch/ucp_textResourceModifier
-          github-sha: 2025ebb8360664003cd212867c2816df2740d1e3
-          github-tag: main
+          github-sha: 7ae7c0cbd34c7db8f9cc7cd789b69f8863293ee2
+          github-tag: dev
     - definition:
         name: textResourceModifier
         version: 0.3.0
@@ -785,13 +786,13 @@ extensions:
           github-tag: main
     - definition:
         name: ucp2-legacy
-        version: 2.15.2
+        version: 2.15.3
         type: module
       contents:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-ucp2-legacy
-          github-sha: 3fd852df9ac3f2b00595512555e9043e3b624437
+          github-sha: d13b121c166f0b5582bf4c993da4790a25d2d552
           github-tag: main
     - definition:
         name: winProcHandler
@@ -805,23 +806,23 @@ extensions:
           github-tag: main
     - definition:
         name: running-units
-        version: 1.0.2
+        version: 1.0.4
         type: module
       contents:
         source:
           method: github
           url: gynt/ucp-extension-running-units
-          github-sha: 8cbfdf7ef2846d16dd5dda0a18ba4937aae59ed1
+          github-sha: 0f61098a1e3178c25faacca76989f9b50900e89b
           github-tag: main
     - definition:
         name: rebalancer
-        version: 1.1.3
+        version: 1.1.9
         type: module
       contents:
         source:
           method: github
           url: CIO61/rebalancer
-          github-sha: b3e1a36020b6b00f06a6799d3ede09a4dd5067a5
+          github-sha: e315ff74f1091e24bc985ea926acd06e67a921b2
           github-tag: master
     - definition:
         name: citizens
@@ -835,13 +836,13 @@ extensions:
           github-tag: main
     - definition:
         name: custom-skirmish-trails
-        version: 1.2.6
+        version: 1.5.0
         type: module
       contents:
         source:
           method: github
           url: gynt/ucp-extension-custom-skirmish-trails
-          github-sha: 7afdbd93db2d1c432cfb04ee2cac568f6254c462
+          github-sha: 5b97116eb574e4ed7ded9d161da4dc7fbb7dd77d
           github-tag: main
     - definition:
         name: workers
@@ -855,34 +856,34 @@ extensions:
           github-tag: main
     - definition:
         name: ai-ox-tethers
-        version: 1.0.3
+        version: 1.0.4
         type: module
       contents:
         source:
           method: github
           url: gynt/ucp-extension-ai-ox-tethers
-          github-sha: fc1209d6dd55b4f1ff9496f50b0f66ee81f97983
+          github-sha: 6b2e94d60dda033873f1675447d97b24c5c66ab9
           github-tag: main
 
     - definition:
         type: module
         name: map-extensions
-        version: 1.0.0
+        version: 1.2.2
       contents:
         source:
           method: github
           url: gynt/ucp-extension-map-extensions
-          github-sha: d9399125831c96a46701a510542e09f2a031971f
+          github-sha: 42ac477b114e53b7c8f9bd08df8179c3ffad9a2f
           github-tag: main
     - definition:
         name: protocol
-        version: 1.0.0
+        version: 1.1.10
         type: module
       contents:
         source:
           method: github
           url: gynt/ucp-extension-protocol
-          github-sha: 30f34ee79e0585f05b2729d01b192de374d0bae5
+          github-sha: 657894362e16ece2bd7adaf36e5496bba99a766d
           github-tag: main
     - definition:
         name: cffi
@@ -916,14 +917,14 @@ extensions:
           github-tag: test-d3a807cfee70
     - definition:
         name: map-png
-        version: 0.1.2
+        version: 0.3.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-png
-          github-sha: 14f2c6c68054935af1e9992979e56c06827f700f
-          github-tag: v0.1.2
+          github-sha: 0ae8bceaaf788cb6420063693569c6d57520d447
+          github-tag: main
     - definition:
         name: audio-fixes
         version: 0.1.1
@@ -956,13 +957,13 @@ extensions:
           github-tag: main
     - definition:
         name: custom-hotkeys
-        version: 0.3.0
+        version: 0.3.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-custom-hotkeys
-          github-sha: 6f5686e2b29cc15c54daf81c991559c66c9fe326
+          github-sha: 20335c31c9aa4456936985c2e754e8a3f1f0ca58
           github-tag: main
     - definition:
         name: full-minimap
@@ -972,6 +973,6 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: e18e054920cb0731e38fe1a1c8de18ba7af727c0
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: full-minimap
