@@ -210,13 +210,13 @@ extensions:
           github-tag: main
     - definition:
         name: ConqueringChristmas
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Monsterfisch/ConqueringChristmas_-Stronghold1_textures-with-snow-
-          github-sha: cc03cf4d47d06657402365987a7699c2cbd27e25
+          github-sha: 8390dd814d8cf11553830584d4d8b37632aa1f4c
           github-tag: main
     - definition:
         name: ConqueringEurope
@@ -615,6 +615,17 @@ extensions:
           github-tag: main
           location: build-over-workers
     - definition:
+        name: route-search
+        version: 1.0.3
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
+          github-tag: main
+          location: route-search
+    - definition:
         name: autoclicker
         version: 1.0.2
         type: module
@@ -976,3 +987,215 @@ extensions:
           github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: full-minimap
+    - definition:
+        name: chat
+        version: 1.0.1
+        type: module
+      contents:
+        source:
+          method: github
+          url: gynt/ucp-extension-chat
+          github-sha: 0447571a2328d2035f317e12ff0de30f9fb08e5b
+          github-tag: main
+    - definition:
+        name: aic-tactics
+        version: 0.0.25
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/extension-aic-tactics
+          github-sha: b1b13dc4441a0906be88a4b1a0d0f6f69c534404
+          github-tag: feat/attack-patrol-orders
+    - definition:
+        name: automarket
+        version: 1.1.1
+        type: module
+      contents:
+        source:
+          method: github
+          url: gynt/ucp-extension-automarket
+          github-sha: 9c1794f393fad855294da07375d69d20381c0cbf
+          github-tag: main
+    - definition:
+        name: custom-projectiles
+        version: 1.8.22
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/extension-projectileModifier
+          github-sha: c109e0e198cf69cef957fecc9c741f0b057d3c72
+          github-tag: main
+    - definition:
+        name: map-render
+        version: 0.1.0
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-map-render
+          github-sha: 3f07823b7d9637327ffcf851221066de23f00cca
+          github-tag: main
+    - definition:
+        name: map-weather
+        version: 0.1.0
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-map-weather
+          github-sha: 7e32b9885036a8191afd2076460cab65dc0be5d4
+          github-tag: main
+    - definition:
+        name: timeprovider
+        version: 0.1.0
+        type: module
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-timeprovider
+          github-sha: fac972acbf1dbb9575d1b6686e98d45df8795518
+          github-tag: main
+    - definition:
+        name: autosave
+        version: 1.0.4
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/Stronghold_Crusader_Autosave
+          github-sha: 6904da955c19d11022344c5fd96fb9e66ac5b3f1
+          github-tag: main
+    - definition:
+        name: attack-move
+        version: 1.0.4
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/AttackMove
+          github-sha: 4ba4cb64049aecd80062fd426b191ebffd2fd81c
+          github-tag: main
+          location: module
+    - definition:
+        name: improved-siegeengines
+        version: 1.0.36
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ImprovedSiegeengines
+          github-sha: f6eefcdc90aa21215b2ad432e07a41b71a4154f9
+          github-tag: main
+          location: module
+    - definition:
+        name: improved-tunnelers
+        version: 1.7.16
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ImprovedTunnelers
+          github-sha: 6d0b681a8eace7817dce931b408cb72008a1279f
+          github-tag: main
+          location: module
+    - definition:
+        name: map-editor-improvements
+        version: 1.0.90
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/MapEditorImprovements
+          github-sha: 14f74cc3f56be2b0766fc17112b234f2b736b23a
+          github-tag: main
+          location: module
+    - definition:
+        name: outpost-control
+        version: 1.0.23
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/OutpostControl
+          github-sha: 3a7f76b3514535043ed6d20aed47a7ddf7c98e3a
+          github-tag: master
+          location: module
+    - definition:
+        name: smarter-buildings
+        version: 1.0.14
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/smarter-buildings
+          github-sha: 57733966fa0412eb021bcf77ada733fdbfa192f1
+          github-tag: main
+          location: module
+    - definition:
+        name: smarter-gatehouses
+        version: 1.0.12
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterGatehouses
+          github-sha: 9d7a504ed9f28c287fcea7e3c6a7c4df269f1cad
+          github-tag: main
+          location: module
+    - definition:
+        name: smarter-pathing
+        version: 1.0.7
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterPathing
+          github-sha: dc7d89ce90f3350656079bed83d744ce6a1e5b64
+          github-tag: main
+          location: module
+    - definition:
+        name: smarter-recruits
+        version: 1.0.14
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/smarter-recruits
+          github-sha: 2785c3a1e8cbce3b8066bb6c1f31789e3c3951e9
+          github-tag: main
+          location: module
+    - definition:
+        name: smarter-walls
+        version: 1.0.26
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterWalls
+          github-sha: cc0c890e3fc9e1887f047f830c1698c7e96b0565
+          github-tag: master
+          location: module
+    - definition:
+        name: smooth-zoom
+        version: 1.0.4
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmoothZoom
+          github-sha: cbd1dcbc3943b4b4c64bd625fe70c409e9cdc657
+          github-tag: main
+          location: module
+    - definition:
+        name: themed-buildings
+        version: 1.0.6
+        type: module
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ThemedBuildings
+          github-sha: 1f049277c45e6d5521d6684d335c26c55b91dd1f
+          github-tag: master
+          location: module
