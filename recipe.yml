@@ -218,6 +218,95 @@ extensions:
           url: Monsterfisch/ConqueringChristmas_-Stronghold1_textures-with-snow-
           github-sha: 8390dd814d8cf11553830584d4d8b37632aa1f4c
           github-tag: main
+# A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
+    - definition:
+        name: ChristmasCalendar
+        version: 2.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
+          github-tag: ucp3
+          location: ChristmasCalendar
+    - definition:
+        name: ChristmasCalendar-AI
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
+          github-tag: ucp3
+          location: ChristmasCalendar-AI
+    - definition:
+        name: ChristmasCalendar-Balance
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
+          github-tag: ucp3
+          location: ChristmasCalendar-Balance
+    - definition:
+        name: ChristmasCalendar-Hard
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
+          github-tag: ucp3
+          location: ChristmasCalendar-Hard
+    - definition:
+        name: ChristmasCalendar-Maps
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
+          github-tag: ucp3
+          location: ChristmasCalendar-Maps
+    - definition:
+        name: ChristmasCalendar-Normal
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
+          github-tag: ucp3
+          location: ChristmasCalendar-Normal
+    - definition:
+        name: ChristmasCalendar-Settings
+        version: 1.0.2
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
+          github-tag: ucp3
+          location: ChristmasCalendar-Settings
+    - definition:
+        name: ChristmasCalendar-Story
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
+          github-tag: ucp3
+          location: ChristmasCalendar-Story
     - definition:
         name: ConqueringEurope
         version: 1.0.1
@@ -847,14 +936,14 @@ extensions:
           github-tag: preview/gui-1.0.17-discovery-citizens
     - definition:
         name: custom-skirmish-trails
-        version: 1.5.0
+        version: 1.5.1
         type: module
       contents:
         source:
           method: github
-          url: gynt/ucp-extension-custom-skirmish-trails
-          github-sha: 5b97116eb574e4ed7ded9d161da4dc7fbb7dd77d
-          github-tag: main
+          url: Krarilotus/ucp-extension-custom-skirmish-trails
+          github-sha: 7fd4a286d4f7f5959e329c759cc70be863545fee
+          github-tag: fix/scenario-trail-dates
     - definition:
         name: workers
         version: 0.0.2
@@ -879,13 +968,13 @@ extensions:
     - definition:
         type: module
         name: map-extensions
-        version: 1.2.2
+        version: 1.2.3
       contents:
         source:
           method: github
-          url: gynt/ucp-extension-map-extensions
-          github-sha: 42ac477b114e53b7c8f9bd08df8179c3ffad9a2f
-          github-tag: main
+          url: Krarilotus/ucp-extension-map-extensions
+          github-sha: b2f4289f5b9240b817145da086cafd93965ca19e
+          github-tag: fix/early-probe-plugin-maps
     - definition:
         name: protocol
         version: 1.1.10
