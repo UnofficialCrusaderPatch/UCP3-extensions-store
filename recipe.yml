@@ -227,7 +227,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: f5916809f82f45ad6a6e8505871bb2f55f95ab02
+          github-sha: 7f1ceafc13bf653f360eb6fbb23a72ab224c0030
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -238,7 +238,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: f5916809f82f45ad6a6e8505871bb2f55f95ab02
+          github-sha: 7f1ceafc13bf653f360eb6fbb23a72ab224c0030
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -249,7 +249,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: f5916809f82f45ad6a6e8505871bb2f55f95ab02
+          github-sha: 7f1ceafc13bf653f360eb6fbb23a72ab224c0030
           github-tag: ucp3
           location: ChristmasCalendar-Balance
     - definition:
@@ -260,7 +260,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: f5916809f82f45ad6a6e8505871bb2f55f95ab02
+          github-sha: 7f1ceafc13bf653f360eb6fbb23a72ab224c0030
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
@@ -271,7 +271,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: f5916809f82f45ad6a6e8505871bb2f55f95ab02
+          github-sha: 7f1ceafc13bf653f360eb6fbb23a72ab224c0030
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
@@ -282,7 +282,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: f5916809f82f45ad6a6e8505871bb2f55f95ab02
+          github-sha: 7f1ceafc13bf653f360eb6fbb23a72ab224c0030
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
@@ -293,7 +293,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: f5916809f82f45ad6a6e8505871bb2f55f95ab02
+          github-sha: 7f1ceafc13bf653f360eb6fbb23a72ab224c0030
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
@@ -304,7 +304,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: f5916809f82f45ad6a6e8505871bb2f55f95ab02
+          github-sha: 7f1ceafc13bf653f360eb6fbb23a72ab224c0030
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -1098,13 +1098,13 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 0.0.27
+        version: 0.0.28
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-aic-tactics
-          github-sha: 34b105027f8f576a033c34c7fd2b64a0561cf2d4
+          github-sha: 133a78bed449a5d6df62ef3af278b1b395dd078a
           github-tag: feat/attack-patrol-orders
     - definition:
         name: automarket
