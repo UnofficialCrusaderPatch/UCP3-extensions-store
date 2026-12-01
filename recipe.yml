@@ -968,13 +968,13 @@ extensions:
     - definition:
         type: module
         name: map-extensions
-        version: 1.2.2
+        version: 1.2.3
       contents:
         source:
           method: github
-          url: gynt/ucp-extension-map-extensions
-          github-sha: 42ac477b114e53b7c8f9bd08df8179c3ffad9a2f
-          github-tag: main
+          url: Krarilotus/ucp-extension-map-extensions
+          github-sha: b2f4289f5b9240b817145da086cafd93965ca19e
+          github-tag: fix/early-probe-plugin-maps
     - definition:
         name: protocol
         version: 1.1.10
