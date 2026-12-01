@@ -227,7 +227,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 0d305a54f408d3b7b1e19fbf8b45cad2a47bd382
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -238,7 +238,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 0d305a54f408d3b7b1e19fbf8b45cad2a47bd382
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -249,7 +249,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 0d305a54f408d3b7b1e19fbf8b45cad2a47bd382
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
           github-tag: ucp3
           location: ChristmasCalendar-Balance
     - definition:
@@ -260,7 +260,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 0d305a54f408d3b7b1e19fbf8b45cad2a47bd382
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
@@ -271,7 +271,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 0d305a54f408d3b7b1e19fbf8b45cad2a47bd382
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
@@ -282,7 +282,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 0d305a54f408d3b7b1e19fbf8b45cad2a47bd382
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
@@ -293,7 +293,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 0d305a54f408d3b7b1e19fbf8b45cad2a47bd382
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
@@ -304,7 +304,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 0d305a54f408d3b7b1e19fbf8b45cad2a47bd382
+          github-sha: 131102510c1ff75da6e523758225425ab4168e4b
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
