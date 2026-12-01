@@ -837,14 +837,14 @@ extensions:
           github-tag: master
     - definition:
         name: citizens
-        version: 1.0.1
+        version: 1.0.2
         type: module
       contents:
         source:
           method: github
-          url: gynt/ucp-extension-citizens
-          github-sha: 46c9af6daaad564de229cfbd2b8e2739e2b96934
-          github-tag: main
+          url: Krarilotus/ucp-extension-citizens
+          github-sha: f2ae0e7096d8fe4c73ad95c7c5b1d6c8e4607611
+          github-tag: preview/gui-1.0.17-discovery-citizens
     - definition:
         name: custom-skirmish-trails
         version: 1.5.0
@@ -857,14 +857,14 @@ extensions:
           github-tag: main
     - definition:
         name: workers
-        version: 0.0.1
+        version: 0.0.2
         type: module
       contents:
         source:
           method: github
-          url: gynt/ucp-extension-workers
-          github-sha: e7a629c031308fe1b9dca467213f4e1b943479db
-          github-tag: main
+          url: Krarilotus/ucp-extension-workers
+          github-sha: 02825972b7bbc934c8210d11b78bab99809fa8ca
+          github-tag: preview/gui-1.0.17-discovery-workers
     - definition:
         name: ai-ox-tethers
         version: 1.0.4
