@@ -772,7 +772,7 @@ extensions:
         source:
           method: github
           url: UnofficialCrusaderPatch/ucp_gmResourceModifier
-          github-sha: 654219145c16d86a66364b30bd6c4a6b7ef249b5
+          github-sha: 6e75ad528a7eca06060766a4fe671d488e4f3170
           github-tag: main
     - definition:
         name: gmResourceModifier
@@ -792,7 +792,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp_graphicsApiReplacer
-          github-sha: 1c677ccd715bae33abc0f9d66550821049304b7c
+          github-sha: 9ef51adedb026abad4a89bd8ba0109446be69c06
           github-tag: perf/contiguous-frame-copy
           rebuild-on-source-change: true
     - definition:
@@ -872,7 +872,7 @@ extensions:
         source:
           method: github
           url: UnofficialCrusaderPatch/ucp_textResourceModifier
-          github-sha: 7ae7c0cbd34c7db8f9cc7cd789b69f8863293ee2
+          github-sha: 653c3d769ede77d4a6609020aaef419e25b7db8b
           github-tag: dev
     - definition:
         name: textResourceModifier
@@ -1144,7 +1144,7 @@ extensions:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-timeprovider
-          github-sha: fac972acbf1dbb9575d1b6686e98d45df8795518
+          github-sha: 9ccdea50ee478048c8c1513c1ad130565d7496c8
           github-tag: main
     - definition:
         name: autosave
