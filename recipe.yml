@@ -942,7 +942,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp-extension-custom-skirmish-trails
-          github-sha: 8a99ea307298239f779fa54f0464e1306dd40ec2
+          github-sha: 4b63c303ea23f4cd8d0a90a10476fcbfa89c8dcf
           github-tag: fix/chicken-refund
     - definition:
         name: workers
