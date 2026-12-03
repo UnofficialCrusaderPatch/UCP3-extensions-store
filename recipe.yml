@@ -221,24 +221,24 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.3.5
+        version: 2.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 74984be67cd13fe92bc27f59f89fe18994823bf1
+          github-sha: ade6e484816406811d43cc0d5091963f785d61ee
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.7
+        version: 1.0.8
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 74984be67cd13fe92bc27f59f89fe18994823bf1
+          github-sha: ade6e484816406811d43cc0d5091963f785d61ee
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -249,40 +249,40 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 74984be67cd13fe92bc27f59f89fe18994823bf1
+          github-sha: ade6e484816406811d43cc0d5091963f785d61ee
           github-tag: ucp3
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.3.5
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 74984be67cd13fe92bc27f59f89fe18994823bf1
+          github-sha: ade6e484816406811d43cc0d5091963f785d61ee
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.3.5
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 74984be67cd13fe92bc27f59f89fe18994823bf1
+          github-sha: ade6e484816406811d43cc0d5091963f785d61ee
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.3.5
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 74984be67cd13fe92bc27f59f89fe18994823bf1
+          github-sha: ade6e484816406811d43cc0d5091963f785d61ee
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
@@ -293,18 +293,18 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 74984be67cd13fe92bc27f59f89fe18994823bf1
+          github-sha: ade6e484816406811d43cc0d5091963f785d61ee
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.3.5
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 74984be67cd13fe92bc27f59f89fe18994823bf1
+          github-sha: ade6e484816406811d43cc0d5091963f785d61ee
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -736,13 +736,13 @@ extensions:
           github-tag: main
     - definition:
         name: aicloader
-        version: 1.1.10
+        version: 1.1.11
         type: module
       contents:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-aicloader
-          github-sha: 4c2546480d166e6f76201abc348c636a8ead49ce
+          github-sha: eba503b4df4355f720618d37aa5b96f9f0880601
           github-tag: main
     - definition:
         name: aivloader
