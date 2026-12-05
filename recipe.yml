@@ -221,24 +221,24 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.5.1
+        version: 2.5.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 2c3a345d5de24bb0af473a765d58db21fe6e72d4
+          github-sha: d4bf5e559da53b3a262592ee097fd52157da7d27
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.10
+        version: 1.0.11
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 2c3a345d5de24bb0af473a765d58db21fe6e72d4
+          github-sha: d4bf5e559da53b3a262592ee097fd52157da7d27
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.5.1
+        version: 1.5.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 2c3a345d5de24bb0af473a765d58db21fe6e72d4
+          github-sha: d4bf5e559da53b3a262592ee097fd52157da7d27
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.5.1
+        version: 1.5.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 2c3a345d5de24bb0af473a765d58db21fe6e72d4
+          github-sha: d4bf5e559da53b3a262592ee097fd52157da7d27
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.5.1
+        version: 1.5.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 2c3a345d5de24bb0af473a765d58db21fe6e72d4
+          github-sha: d4bf5e559da53b3a262592ee097fd52157da7d27
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.9
+        version: 1.0.10
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 2c3a345d5de24bb0af473a765d58db21fe6e72d4
+          github-sha: d4bf5e559da53b3a262592ee097fd52157da7d27
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.5.1
+        version: 1.5.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 2c3a345d5de24bb0af473a765d58db21fe6e72d4
+          github-sha: d4bf5e559da53b3a262592ee097fd52157da7d27
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -936,13 +936,13 @@ extensions:
           github-tag: preview/gui-1.0.17-discovery-citizens
     - definition:
         name: custom-skirmish-trails
-        version: 1.5.4
+        version: 1.5.5
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-custom-skirmish-trails
-          github-sha: 74d1f6f6a6a53e4dc68aa3ee5aa0061a8d804903
+          github-sha: 11704681169dec9bf60ebdf316d7f326038a4724
           github-tag: fix/chicken-refund
     - definition:
         name: workers
@@ -1098,14 +1098,14 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 0.0.31
+        version: 0.0.32
         type: module
       contents:
         source:
           method: github
-          url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: 950f1f24f7e6685afdf60dd134e174020787c1b8
-          github-tag: main
+          url: Krarilotus/extension-aic-tactics
+          github-sha: afb435cb10fcfed339769a5eca539f366cac6bda
+          github-tag: fix/lord-hunt-follow
     - definition:
         name: automarket
         version: 1.1.1
@@ -1118,13 +1118,13 @@ extensions:
           github-tag: main
     - definition:
         name: ally-deliveries
-        version: 1.0.0
+        version: 1.0.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-ally-deliveries
-          github-sha: ce9e72c83a5ac6b20bef13e799a715c12c65fb6a
+          github-sha: 1fd27a45983f7ed3eb023a24ae181241c91b2f2e
           github-tag: main
     - definition:
         name: custom-projectiles
@@ -1189,13 +1189,13 @@ extensions:
           location: module
     - definition:
         name: improved-siegeengines
-        version: 1.0.37
+        version: 1.0.38
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ImprovedSiegeengines
-          github-sha: f182a5db1a9c8b73fa4fc298ff856566a634f8d7
+          github-sha: 69c11cda92a57360b69adfefe911d12ca7e0ee85
           github-tag: fix/tent-spacing
           location: module
     - definition:
