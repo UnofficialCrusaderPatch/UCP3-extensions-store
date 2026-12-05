@@ -884,7 +884,6 @@ extensions:
           url: TheRedDaemon/ucp_textResourceModifier
           github-sha: 5ab58faf03c47c16f7b23cb6bc651317edf23728
           github-tag: main
-# TODO: UCP2-Legacy 2.15.5 merge commit on main (fix/fast-placing-warning 28365d8).
     - definition:
         name: ucp2-legacy
         version: 2.15.5
@@ -893,7 +892,7 @@ extensions:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-ucp2-legacy
-          github-sha: TODO
+          github-sha: 1e5c8014a53f4ad002c9da584212da9728c6fdf1
           github-tag: main
     - definition:
         name: winProcHandler
