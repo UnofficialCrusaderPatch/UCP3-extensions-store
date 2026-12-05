@@ -221,24 +221,24 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.5.3
+        version: 2.6.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 242a808dc72816ab7cb4d304027967d1b68340b9
+          github-sha: 528569e6990e0a84385887d8df12031e1175de90
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.12
+        version: 1.0.13
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 242a808dc72816ab7cb4d304027967d1b68340b9
+          github-sha: 528569e6990e0a84385887d8df12031e1175de90
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.5.3
+        version: 1.6.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 242a808dc72816ab7cb4d304027967d1b68340b9
+          github-sha: 528569e6990e0a84385887d8df12031e1175de90
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.5.3
+        version: 1.6.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 242a808dc72816ab7cb4d304027967d1b68340b9
+          github-sha: 528569e6990e0a84385887d8df12031e1175de90
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.5.3
+        version: 1.6.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 242a808dc72816ab7cb4d304027967d1b68340b9
+          github-sha: 528569e6990e0a84385887d8df12031e1175de90
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.11
+        version: 1.0.12
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 242a808dc72816ab7cb4d304027967d1b68340b9
+          github-sha: 528569e6990e0a84385887d8df12031e1175de90
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.5.3
+        version: 1.6.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 242a808dc72816ab7cb4d304027967d1b68340b9
+          github-sha: 528569e6990e0a84385887d8df12031e1175de90
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -560,35 +560,35 @@ extensions:
           location: scenario-settings-fix
     - definition:
         name: ucp3-basics
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
+          github-sha: c567a2c1e116ed647d1414d020d3cc51b060c60c
           github-tag: main
           location: ucp3-basics
     - definition:
         name: ucp3-basics-fixes
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
+          github-sha: c567a2c1e116ed647d1414d020d3cc51b060c60c
           github-tag: main
           location: ucp3-basics-fixes
     - definition:
         name: ucp3-recommended
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
+          github-sha: c567a2c1e116ed647d1414d020d3cc51b060c60c
           github-tag: main
           location: ucp3-recommended
 # Module families: each Vanilla root and its Recommended preset are pinned to the same commit.
@@ -902,6 +902,16 @@ extensions:
           github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: worker-delivery-fix
+    - definition:
+        name: map-layer-fixes
+        version: 0.1.4
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/extension-map-layer-fixes
+          github-sha: f5e360d92dd0d6f14c7b0172d28611d9b68cde5d
+          github-tag: main
     - definition:
         name: gatehouse-capture-fix
         version: 0.2.1
@@ -1341,13 +1351,13 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 0.0.33
+        version: 0.0.34
         type: module
       contents:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: 064db8a1c97225319ca14958c0247b3e9609eb30
+          github-sha: bd825ac9c58c168a06eae2267ba5a97a4147f43c
           github-tag: main
     - definition:
         name: automarket
