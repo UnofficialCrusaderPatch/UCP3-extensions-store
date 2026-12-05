@@ -1103,9 +1103,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/extension-aic-tactics
-          github-sha: afb435cb10fcfed339769a5eca539f366cac6bda
-          github-tag: fix/lord-hunt-follow
+          url: UnofficialCrusaderPatch/extension-aic-tactics
+          github-sha: 27182fb8841941c911449cf5420544be4c5b7782
+          github-tag: main
     - definition:
         name: automarket
         version: 1.1.1
