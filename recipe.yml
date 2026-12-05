@@ -886,13 +886,13 @@ extensions:
           github-tag: main
     - definition:
         name: ucp2-legacy
-        version: 2.15.3
+        version: 2.15.4
         type: module
       contents:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-ucp2-legacy
-          github-sha: d13b121c166f0b5582bf4c993da4790a25d2d552
+          github-sha: 6682d1a13d5a40bf915b98a7f7a7f901750cc175
           github-tag: main
     - definition:
         name: winProcHandler
