@@ -40,23 +40,23 @@ extensions:
           github-tag: main
     - definition:
         name: Aggressive-AI-Behaviour
-        version: 1.4.0
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-Aggressive-AI-Behaviour
-          github-sha: 137f71f11a8b6caebfe166ce6156a18b07749718
+          github-sha: 0293a198386683c198622b8b6e97249e9275b370
           github-tag: main
     - definition:
         name: Aggressive-AI-Behaviour-Applied
-        version: 1.4.0
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-Aggressive-AI-Behaviour-Applied
-          github-sha: 26494f52da1d2c222acfeb05545ddc72da8e0c42
+          github-sha: 17ffa952551a9fdbc408bb3bc6c107062839be8d
           github-tag: main
     - definition:
         name: ApeX-AI-Behaviour
@@ -80,23 +80,23 @@ extensions:
           github-tag: main
     - definition:
         name: Vanilla-Interpretation-Castles
-        version: 1.0.2
+        version: 1.0.3
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-Vanilla-Interpretation-Castles
-          github-sha: eef88bc98e462c6ee3a288e03f13dc3b3702e2e6
+          github-sha: 078d166758bccfdd8b038291e2aab7f3e266640e
           github-tag: main
     - definition:
         name: Vanilla-Interpretation-Castles-Applied
-        version: 1.0.2
+        version: 1.0.3
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-Vanilla-Interpretation-Castles-Applied
-          github-sha: 1b9e4a863c20f991fae3eb1b236f010d17ca900f
+          github-sha: 323ed412a79b8cb3df2a5801754a564a92bd499f
           github-tag: main
     - definition:
         name: Vanilla-Retraced-Unlocked
@@ -591,6 +591,249 @@ extensions:
           github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: ucp3-recommended
+# Module families: each Vanilla root and its Recommended preset are pinned to the same commit.
+    - definition:
+        name: attack-move-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/AttackMove
+          github-sha: 4ba4cb64049aecd80062fd426b191ebffd2fd81c
+          github-tag: main
+          location: attack-move-vanilla
+    - definition:
+        name: attack-move-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/AttackMove
+          github-sha: 4ba4cb64049aecd80062fd426b191ebffd2fd81c
+          github-tag: main
+          location: attack-move-recommended
+    - definition:
+        name: improved-siegeengines-vanilla
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ImprovedSiegeengines
+          github-sha: f6eefcdc90aa21215b2ad432e07a41b71a4154f9
+          github-tag: main
+          location: improved-siegeengines-vanilla
+    - definition:
+        name: improved-siegeengines-recommended
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ImprovedSiegeengines
+          github-sha: f6eefcdc90aa21215b2ad432e07a41b71a4154f9
+          github-tag: main
+          location: improved-siegeengines-recommended
+    - definition:
+        name: improved-tunnelers-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ImprovedTunnelers
+          github-sha: 6d0b681a8eace7817dce931b408cb72008a1279f
+          github-tag: main
+          location: improved-tunnelers-vanilla
+    - definition:
+        name: improved-tunnelers-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ImprovedTunnelers
+          github-sha: 6d0b681a8eace7817dce931b408cb72008a1279f
+          github-tag: main
+          location: improved-tunnelers-recommended
+    - definition:
+        name: outpost-control-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/OutpostControl
+          github-sha: 3a7f76b3514535043ed6d20aed47a7ddf7c98e3a
+          github-tag: master
+          location: outpost-control-vanilla
+    - definition:
+        name: outpost-control-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/OutpostControl
+          github-sha: 3a7f76b3514535043ed6d20aed47a7ddf7c98e3a
+          github-tag: master
+          location: outpost-control-recommended
+    - definition:
+        name: smarter-buildings-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/smarter-buildings
+          github-sha: 57733966fa0412eb021bcf77ada733fdbfa192f1
+          github-tag: main
+          location: smarter-buildings-vanilla
+    - definition:
+        name: smarter-buildings-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/smarter-buildings
+          github-sha: 57733966fa0412eb021bcf77ada733fdbfa192f1
+          github-tag: main
+          location: smarter-buildings-recommended
+    - definition:
+        name: smarter-gatehouses-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterGatehouses
+          github-sha: 9d7a504ed9f28c287fcea7e3c6a7c4df269f1cad
+          github-tag: main
+          location: smarter-gatehouses-vanilla
+    - definition:
+        name: smarter-gatehouses-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterGatehouses
+          github-sha: 9d7a504ed9f28c287fcea7e3c6a7c4df269f1cad
+          github-tag: main
+          location: smarter-gatehouses-recommended
+    - definition:
+        name: smarter-pathing-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterPathing
+          github-sha: dc7d89ce90f3350656079bed83d744ce6a1e5b64
+          github-tag: main
+          location: smarter-pathing-vanilla
+    - definition:
+        name: smarter-pathing-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterPathing
+          github-sha: dc7d89ce90f3350656079bed83d744ce6a1e5b64
+          github-tag: main
+          location: smarter-pathing-recommended
+    - definition:
+        name: smarter-recruits-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/smarter-recruits
+          github-sha: 2785c3a1e8cbce3b8066bb6c1f31789e3c3951e9
+          github-tag: main
+          location: smarter-recruits-vanilla
+    - definition:
+        name: smarter-recruits-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/smarter-recruits
+          github-sha: 2785c3a1e8cbce3b8066bb6c1f31789e3c3951e9
+          github-tag: main
+          location: smarter-recruits-recommended
+    - definition:
+        name: smarter-walls-vanilla
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterWalls
+          github-sha: cc0c890e3fc9e1887f047f830c1698c7e96b0565
+          github-tag: master
+          location: smarter-walls-vanilla
+    - definition:
+        name: smarter-walls-recommended
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/SmarterWalls
+          github-sha: cc0c890e3fc9e1887f047f830c1698c7e96b0565
+          github-tag: master
+          location: smarter-walls-recommended
+    - definition:
+        name: themed-buildings-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ThemedBuildings
+          github-sha: 1f049277c45e6d5521d6684d335c26c55b91dd1f
+          github-tag: master
+          location: themed-buildings-vanilla
+    - definition:
+        name: themed-buildings-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Monsterfisch/ThemedBuildings
+          github-sha: 1f049277c45e6d5521d6684d335c26c55b91dd1f
+          github-tag: master
+          location: themed-buildings-recommended
+    - definition:
+        name: map-editor-improvements-vanilla
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/MapEditorImprovements
+          github-sha: adb114b5f2c46b419d9a85cb16dad13ed11b8ccf
+          github-tag: feat/hotkeys-recommendation
+          location: map-editor-improvements-vanilla
+    - definition:
+        name: map-editor-improvements-recommended
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/MapEditorImprovements
+          github-sha: adb114b5f2c46b419d9a85cb16dad13ed11b8ccf
+          github-tag: feat/hotkeys-recommendation
+          location: map-editor-improvements-recommended
 # Modules
     - definition:
         name: aiv-troops-behaviour
@@ -1211,14 +1454,14 @@ extensions:
           location: module
     - definition:
         name: map-editor-improvements
-        version: 1.0.90
+        version: 1.0.91
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/MapEditorImprovements
-          github-sha: 14f74cc3f56be2b0766fc17112b234f2b736b23a
-          github-tag: main
+          url: Krarilotus/MapEditorImprovements
+          github-sha: adb114b5f2c46b419d9a85cb16dad13ed11b8ccf
+          github-tag: feat/hotkeys-recommendation
           location: module
     - definition:
         name: outpost-control
