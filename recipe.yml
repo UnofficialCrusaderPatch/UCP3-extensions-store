@@ -555,8 +555,8 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
-          github-tag: fix/defaults-and-gatehouse-lord
+          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
           location: scenario-settings-fix
     - definition:
         name: ucp3-basics
@@ -888,8 +888,8 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
-          github-tag: fix/defaults-and-gatehouse-lord
+          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
           location: hopfarm-limit-fix
     - definition:
         name: worker-delivery-fix
@@ -899,8 +899,8 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
-          github-tag: fix/defaults-and-gatehouse-lord
+          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
           location: worker-delivery-fix
     - definition:
         name: map-layer-fixes
@@ -920,8 +920,8 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
-          github-tag: fix/defaults-and-gatehouse-lord
+          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
           location: gatehouse-capture-fix
     - definition:
         name: hunter-targeting-fix
@@ -931,8 +931,8 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
-          github-tag: fix/defaults-and-gatehouse-lord
+          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
           location: hunter-targeting-fix
     - definition:
         name: fixed-engineers
@@ -1336,8 +1336,8 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
-          github-tag: fix/defaults-and-gatehouse-lord
+          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
           location: full-minimap
     - definition:
         name: chat
@@ -1356,9 +1356,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/extension-aic-tactics
-          github-sha: bd1aa047420c5386be9c4c1555c6fd63f17c6e5b
-          github-tag: fix/relief-unasked-ai-only
+          url: UnofficialCrusaderPatch/extension-aic-tactics
+          github-sha: f622cb32b7afe739684c350c5c7851960b645af4
+          github-tag: main
     - definition:
         name: automarket
         version: 1.1.1
@@ -1407,8 +1407,8 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-weather
-          github-sha: 65a192b33e61735e0f1468053baf4223f66dedef
-          github-tag: fix/weather-survives-tab-out
+          github-sha: aad0dbdb404814be16feb6deeaca8c08ece8dd0d
+          github-tag: main
     - definition:
         name: timeprovider
         version: 0.1.0
