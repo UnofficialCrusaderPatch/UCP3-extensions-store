@@ -221,24 +221,24 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.6.0
+        version: 2.6.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 528569e6990e0a84385887d8df12031e1175de90
+          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.13
+        version: 1.0.14
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 528569e6990e0a84385887d8df12031e1175de90
+          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.6.0
+        version: 1.6.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 528569e6990e0a84385887d8df12031e1175de90
+          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.6.0
+        version: 1.6.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 528569e6990e0a84385887d8df12031e1175de90
+          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.6.0
+        version: 1.6.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 528569e6990e0a84385887d8df12031e1175de90
+          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.12
+        version: 1.0.13
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 528569e6990e0a84385887d8df12031e1175de90
+          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.6.0
+        version: 1.6.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 528569e6990e0a84385887d8df12031e1175de90
+          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -549,14 +549,14 @@ extensions:
           location: ucp3-fixes
     - definition:
         name: scenario-settings-fix
-        version: 0.1.0
+        version: 0.1.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
+          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
+          github-tag: fix/defaults-and-gatehouse-lord
           location: scenario-settings-fix
     - definition:
         name: ucp3-basics
@@ -882,25 +882,25 @@ extensions:
     # From 0.2.0 on, Hop Farm Counting Fix (by Daniel Fleger) is published from Krarilotus/ucp3-fixes; 0.1.2 stays from DanielFleger/ucp3-fixes.
     - definition:
         name: hopfarm-limit-fix
-        version: 0.2.1
+        version: 0.2.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
+          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
+          github-tag: fix/defaults-and-gatehouse-lord
           location: hopfarm-limit-fix
     - definition:
         name: worker-delivery-fix
-        version: 0.2.1
+        version: 0.2.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
+          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
+          github-tag: fix/defaults-and-gatehouse-lord
           location: worker-delivery-fix
     - definition:
         name: map-layer-fixes
@@ -914,25 +914,25 @@ extensions:
           github-tag: main
     - definition:
         name: gatehouse-capture-fix
-        version: 0.2.1
+        version: 0.2.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
+          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
+          github-tag: fix/defaults-and-gatehouse-lord
           location: gatehouse-capture-fix
     - definition:
         name: hunter-targeting-fix
-        version: 0.2.1
+        version: 0.2.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
+          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
+          github-tag: fix/defaults-and-gatehouse-lord
           location: hunter-targeting-fix
     - definition:
         name: fixed-engineers
@@ -1330,14 +1330,14 @@ extensions:
           github-tag: fix/pan-held-in-panels
     - definition:
         name: full-minimap
-        version: 1.0.0
+        version: 1.0.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
+          github-sha: 4303797ab4c8146315b61c18cd8af4be7565d484
+          github-tag: fix/defaults-and-gatehouse-lord
           location: full-minimap
     - definition:
         name: chat
@@ -1351,14 +1351,14 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 0.0.34
+        version: 0.0.35
         type: module
       contents:
         source:
           method: github
-          url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: bd825ac9c58c168a06eae2267ba5a97a4147f43c
-          github-tag: main
+          url: Krarilotus/extension-aic-tactics
+          github-sha: 8ba69a919f5e75d7ea49c37a6c467cc914ea53de
+          github-tag: fix/relief-unasked-ai-only
     - definition:
         name: automarket
         version: 1.1.1
@@ -1401,14 +1401,14 @@ extensions:
           github-tag: main
     - definition:
         name: map-weather
-        version: 0.1.0
+        version: 0.1.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-weather
-          github-sha: 7e32b9885036a8191afd2076460cab65dc0be5d4
-          github-tag: main
+          github-sha: 65a192b33e61735e0f1468053baf4223f66dedef
+          github-tag: fix/weather-survives-tab-out
     - definition:
         name: timeprovider
         version: 0.1.0
@@ -1464,13 +1464,13 @@ extensions:
           location: module
     - definition:
         name: map-editor-improvements
-        version: 1.0.91
+        version: 1.0.92
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: adb114b5f2c46b419d9a85cb16dad13ed11b8ccf
+          github-sha: 144f13660dc84e6328d224bfb0443bb7f2babc10
           github-tag: feat/hotkeys-recommendation
           location: module
     - definition:
