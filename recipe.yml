@@ -221,7 +221,7 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.7.0
+        version: 2.7.1
         type: plugin
       contents:
         source:
@@ -232,7 +232,7 @@ extensions:
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.16
+        version: 1.0.17
         type: plugin
       contents:
         source:
@@ -254,7 +254,7 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.7.0
+        version: 1.7.1
         type: plugin
       contents:
         source:
@@ -265,7 +265,7 @@ extensions:
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.7.0
+        version: 1.7.1
         type: plugin
       contents:
         source:
@@ -276,7 +276,7 @@ extensions:
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.7.0
+        version: 1.7.1
         type: plugin
       contents:
         source:
@@ -298,7 +298,7 @@ extensions:
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.7.0
+        version: 1.7.1
         type: plugin
       contents:
         source:
