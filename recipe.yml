@@ -324,9 +324,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ConqueringArabia_-fixed_updated_StrongholdCrusader_texture-
-          github-sha: 03bd9cc1102e8798cce85462fac1f2e1f1cdac5a
-          github-tag: ucp3-integration
+          url: Monsterfisch/ConqueringArabia_-fixed_updated_StrongholdCrusader_texture-
+          github-sha: ed1d0ee6550bd99e85f442d5f820c515032ce029
+          github-tag: main
     - definition:
         name: Kirito-Kun
         version: 1.0.0
@@ -643,9 +643,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedSiegeengines
+          url: Monsterfisch/ImprovedSiegeengines
           github-sha: 926a1b0436f8d2a2970967d8ea23de65540d84bc
-          github-tag: fix/tent-spacing
+          github-tag: main
           location: improved-siegeengines-recommended
     - definition:
         name: improved-siegeengines-recommended
@@ -654,9 +654,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedSiegeengines
-          github-sha: dd6e669c86caf7a5ea3cc4e4da457aa53a9e43c2
-          github-tag: fix/tent-spacing
+          url: Monsterfisch/ImprovedSiegeengines
+          github-sha: b63d38ec5f3f091889e9458f691da2234954556e
+          github-tag: main
           location: improved-siegeengines-recommended
     - definition:
         name: improved-tunnelers-vanilla
@@ -709,9 +709,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/OutpostControl
-          github-sha: 9f5977a266a82d1a80c83000644e7b77b86cb039
-          github-tag: families/recommended-waves-jobs
+          url: Monsterfisch/OutpostControl
+          github-sha: c3a4e123d0c9740f391789a6b4b2c4a7bc71f5bc
+          github-tag: master
           location: outpost-control-recommended
     - definition:
         name: smarter-buildings-vanilla
@@ -852,9 +852,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/MapEditorImprovements
-          github-sha: adb114b5f2c46b419d9a85cb16dad13ed11b8ccf
-          github-tag: feat/hotkeys-recommendation
+          url: Monsterfisch/MapEditorImprovements
+          github-sha: 4e92d6a7607f8fa47baae69be9150ba99668d83c
+          github-tag: main
           location: map-editor-improvements-vanilla
     - definition:
         name: map-editor-improvements-recommended
@@ -863,9 +863,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/MapEditorImprovements
-          github-sha: adb114b5f2c46b419d9a85cb16dad13ed11b8ccf
-          github-tag: feat/hotkeys-recommendation
+          url: Monsterfisch/MapEditorImprovements
+          github-sha: 4e92d6a7607f8fa47baae69be9150ba99668d83c
+          github-tag: main
           location: map-editor-improvements-recommended
     - definition:
         name: audio-fixes-vanilla
@@ -1094,9 +1094,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/Stronghold_Crusader_Autosave
-          github-sha: 48829ada82f52af07b97b1cb4feb66cc14053093
-          github-tag: families/autosave
+          url: Monsterfisch/Stronghold_Crusader_Autosave
+          github-sha: 3abf1a3bb9286e1697ab7af092818608c946bc52
+          github-tag: main
           location: autosave-vanilla
     - definition:
         name: autosave-recommended
@@ -1105,9 +1105,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/Stronghold_Crusader_Autosave
-          github-sha: 48829ada82f52af07b97b1cb4feb66cc14053093
-          github-tag: families/autosave
+          url: Monsterfisch/Stronghold_Crusader_Autosave
+          github-sha: 3abf1a3bb9286e1697ab7af092818608c946bc52
+          github-tag: main
           location: autosave-recommended
 # Modules
     - definition:
@@ -1500,9 +1500,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-map-extensions
-          github-sha: b2f4289f5b9240b817145da086cafd93965ca19e
-          github-tag: fix/early-probe-plugin-maps
+          url: gynt/ucp-extension-map-extensions
+          github-sha: db516c50c4f518f7ba6de9f92d98d29a5215cd81
+          github-tag: main
     - definition:
         name: protocol
         version: 1.1.10
@@ -1722,9 +1722,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedSiegeengines
-          github-sha: dd6e669c86caf7a5ea3cc4e4da457aa53a9e43c2
-          github-tag: fix/tent-spacing
+          url: Monsterfisch/ImprovedSiegeengines
+          github-sha: b63d38ec5f3f091889e9458f691da2234954556e
+          github-tag: main
           location: module
     - definition:
         name: improved-tunnelers
@@ -1733,9 +1733,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedTunnelers
-          github-sha: 1d8c92745befba71a2b560d3ddeb3dc6726a0841
-          github-tag: fix/enemy-test-x
+          url: Monsterfisch/ImprovedTunnelers
+          github-sha: 58e7dd74f8b965a7796562744029133e4708bc25
+          github-tag: main
           location: module
     - definition:
         name: map-editor-improvements
@@ -1744,9 +1744,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/MapEditorImprovements
-          github-sha: 144f13660dc84e6328d224bfb0443bb7f2babc10
-          github-tag: feat/hotkeys-recommendation
+          url: Monsterfisch/MapEditorImprovements
+          github-sha: 4e92d6a7607f8fa47baae69be9150ba99668d83c
+          github-tag: main
           location: module
     - definition:
         name: outpost-control
@@ -1766,9 +1766,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/smarter-buildings
-          github-sha: 5fe561403360565f309c22a9418d438d87af9821
-          github-tag: fix/repair-button-legacy-keys
+          url: Monsterfisch/smarter-buildings
+          github-sha: a3582f85ddeb7a5e6b25efe8b989ed1a96eb2c7f
+          github-tag: main
           location: module
     - definition:
         name: smarter-gatehouses
@@ -1799,9 +1799,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/smarter-recruits
-          github-sha: 08c441b24e378fb62584b2ee806f721a0971adc9
-          github-tag: fix/recruits-keep-orders
+          url: Monsterfisch/smarter-recruits
+          github-sha: c98c13b7790d1049b74242783ca115ecdc2e8291
+          github-tag: main
           location: module
     - definition:
         name: smarter-walls
