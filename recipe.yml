@@ -221,24 +221,24 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.6.2
+        version: 2.7.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
+          github-sha: 1af4e0ddaf312cf8ffd8cef9989ba9f61fab939d
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.15
+        version: 1.0.16
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
+          github-sha: 1af4e0ddaf312cf8ffd8cef9989ba9f61fab939d
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.6.2
+        version: 1.7.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
+          github-sha: 1af4e0ddaf312cf8ffd8cef9989ba9f61fab939d
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.6.2
+        version: 1.7.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
+          github-sha: 1af4e0ddaf312cf8ffd8cef9989ba9f61fab939d
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.6.2
+        version: 1.7.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
+          github-sha: 1af4e0ddaf312cf8ffd8cef9989ba9f61fab939d
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.14
+        version: 1.0.15
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
+          github-sha: 1af4e0ddaf312cf8ffd8cef9989ba9f61fab939d
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.6.2
+        version: 1.7.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
+          github-sha: 1af4e0ddaf312cf8ffd8cef9989ba9f61fab939d
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -645,6 +645,17 @@ extensions:
           method: github
           url: Krarilotus/ImprovedSiegeengines
           github-sha: 926a1b0436f8d2a2970967d8ea23de65540d84bc
+          github-tag: fix/tent-spacing
+          location: improved-siegeengines-recommended
+    - definition:
+        name: improved-siegeengines-recommended
+        version: 1.0.3
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ImprovedSiegeengines
+          github-sha: dd6e669c86caf7a5ea3cc4e4da457aa53a9e43c2
           github-tag: fix/tent-spacing
           location: improved-siegeengines-recommended
     - definition:
@@ -1706,13 +1717,13 @@ extensions:
           location: module
     - definition:
         name: improved-siegeengines
-        version: 1.0.39
+        version: 1.0.40
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ImprovedSiegeengines
-          github-sha: 25c61f6b270dbc1729e7fa194a03c1562aeb8704
+          github-sha: dd6e669c86caf7a5ea3cc4e4da457aa53a9e43c2
           github-tag: fix/tent-spacing
           location: module
     - definition:
