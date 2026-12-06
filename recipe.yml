@@ -221,24 +221,24 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.6.1
+        version: 2.6.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
+          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.14
+        version: 1.0.15
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
+          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.6.1
+        version: 1.6.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
+          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.6.1
+        version: 1.6.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
+          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.6.1
+        version: 1.6.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
+          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.13
+        version: 1.0.14
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
+          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.6.1
+        version: 1.6.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 7239eaf0d2a06f0ca4c550ceeace330bba586333
+          github-sha: d8432dbacd112bd9cfcde446ff0ce45c86c61433
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -1351,13 +1351,13 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 0.0.35
+        version: 0.0.36
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-aic-tactics
-          github-sha: 8ba69a919f5e75d7ea49c37a6c467cc914ea53de
+          github-sha: bd1aa047420c5386be9c4c1555c6fd63f17c6e5b
           github-tag: fix/relief-unasked-ai-only
     - definition:
         name: automarket
@@ -1442,25 +1442,25 @@ extensions:
           location: module
     - definition:
         name: improved-siegeengines
-        version: 1.0.38
+        version: 1.0.39
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ImprovedSiegeengines
-          github-sha: 69c11cda92a57360b69adfefe911d12ca7e0ee85
+          github-sha: 25c61f6b270dbc1729e7fa194a03c1562aeb8704
           github-tag: fix/tent-spacing
           location: module
     - definition:
         name: improved-tunnelers
-        version: 1.7.16
+        version: 1.7.17
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/ImprovedTunnelers
-          github-sha: 6d0b681a8eace7817dce931b408cb72008a1279f
-          github-tag: main
+          url: Krarilotus/ImprovedTunnelers
+          github-sha: 1d8c92745befba71a2b560d3ddeb3dc6726a0841
+          github-tag: fix/enemy-test-x
           location: module
     - definition:
         name: map-editor-improvements
@@ -1519,14 +1519,14 @@ extensions:
           location: module
     - definition:
         name: smarter-recruits
-        version: 1.0.14
+        version: 1.0.15
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/smarter-recruits
-          github-sha: 2785c3a1e8cbce3b8066bb6c1f31789e3c3951e9
-          github-tag: main
+          url: Krarilotus/smarter-recruits
+          github-sha: 08c441b24e378fb62584b2ee806f721a0971adc9
+          github-tag: fix/recruits-keep-orders
           location: module
     - definition:
         name: smarter-walls
