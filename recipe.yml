@@ -637,6 +637,17 @@ extensions:
           github-tag: main
           location: improved-siegeengines-recommended
     - definition:
+        name: improved-siegeengines-recommended
+        version: 1.0.2
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ImprovedSiegeengines
+          github-sha: 926a1b0436f8d2a2970967d8ea23de65540d84bc
+          github-tag: fix/tent-spacing
+          location: improved-siegeengines-recommended
+    - definition:
         name: improved-tunnelers-vanilla
         version: 1.0.0
         type: plugin
@@ -679,6 +690,17 @@ extensions:
           url: Monsterfisch/OutpostControl
           github-sha: 3a7f76b3514535043ed6d20aed47a7ddf7c98e3a
           github-tag: master
+          location: outpost-control-recommended
+    - definition:
+        name: outpost-control-recommended
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/OutpostControl
+          github-sha: 9f5977a266a82d1a80c83000644e7b77b86cb039
+          github-tag: families/recommended-waves-jobs
           location: outpost-control-recommended
     - definition:
         name: smarter-buildings-vanilla
@@ -834,6 +856,248 @@ extensions:
           github-sha: adb114b5f2c46b419d9a85cb16dad13ed11b8ccf
           github-tag: feat/hotkeys-recommendation
           location: map-editor-improvements-recommended
+    - definition:
+        name: audio-fixes-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/extension-audio-fixes
+          github-sha: b5f6870a3504c3a9dcbdaaef75beb96e483bb1a5
+          github-tag: main
+          location: audio-fixes-vanilla
+    - definition:
+        name: audio-fixes-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/extension-audio-fixes
+          github-sha: b5f6870a3504c3a9dcbdaaef75beb96e483bb1a5
+          github-tag: main
+          location: audio-fixes-recommended
+    - definition:
+        name: interface-visual-fixes-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/extension-interface-visual-fixes
+          github-sha: 2caee1c2c6fe635dd8b3c9f84eb5c7167406af1e
+          github-tag: main
+          location: interface-visual-fixes-vanilla
+    - definition:
+        name: interface-visual-fixes-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/extension-interface-visual-fixes
+          github-sha: 2caee1c2c6fe635dd8b3c9f84eb5c7167406af1e
+          github-tag: main
+          location: interface-visual-fixes-recommended
+    - definition:
+        name: aiv-troops-behaviour-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
+          github-tag: main
+          location: aiv-troops-behaviour-vanilla
+    - definition:
+        name: aiv-troops-behaviour-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
+          github-tag: main
+          location: aiv-troops-behaviour-recommended
+    - definition:
+        name: build-over-workers-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
+          github-tag: main
+          location: build-over-workers-vanilla
+    - definition:
+        name: build-over-workers-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
+          github-tag: main
+          location: build-over-workers-recommended
+    - definition:
+        name: fixed-engineers-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
+          github-tag: main
+          location: fixed-engineers-vanilla
+    - definition:
+        name: fixed-engineers-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
+          github-tag: main
+          location: fixed-engineers-recommended
+    - definition:
+        name: aic-tactics-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-aic-tactics
+          github-sha: 240015e8711232d50c95663a604e9dad425b77d9
+          github-tag: main
+          location: aic-tactics-vanilla
+    - definition:
+        name: aic-tactics-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-aic-tactics
+          github-sha: 240015e8711232d50c95663a604e9dad425b77d9
+          github-tag: main
+          location: aic-tactics-recommended
+    - definition:
+        name: aivloader-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-aivloader
+          github-sha: c072ff9ce09e192b8816f1b493a35be1b42ee9ee
+          github-tag: main
+          location: aivloader-vanilla
+    - definition:
+        name: aivloader-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: UnofficialCrusaderPatch/extension-aivloader
+          github-sha: c072ff9ce09e192b8816f1b493a35be1b42ee9ee
+          github-tag: main
+          location: aivloader-recommended
+    - definition:
+        name: workers-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-workers
+          github-sha: 0405ece86fe8940d7bcf10ba8fe6ce3ebe79fc68
+          github-tag: preview/gui-1.0.17-discovery-workers
+          location: workers-vanilla
+    - definition:
+        name: workers-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-workers
+          github-sha: 0405ece86fe8940d7bcf10ba8fe6ce3ebe79fc68
+          github-tag: preview/gui-1.0.17-discovery-workers
+          location: workers-recommended
+    - definition:
+        name: ai-ox-tethers-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-ai-ox-tethers
+          github-sha: 0757c85674d0e6577cb707f7370bdf78560d13f4
+          github-tag: families/ai-ox-tethers
+          location: ai-ox-tethers-vanilla
+    - definition:
+        name: ai-ox-tethers-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-ai-ox-tethers
+          github-sha: 0757c85674d0e6577cb707f7370bdf78560d13f4
+          github-tag: families/ai-ox-tethers
+          location: ai-ox-tethers-recommended
+    - definition:
+        name: running-units-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-running-units
+          github-sha: 5c048b903284310284a78dcc72f6d27f4e688624
+          github-tag: families/running-units
+          location: running-units-vanilla
+    - definition:
+        name: running-units-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-running-units
+          github-sha: 5c048b903284310284a78dcc72f6d27f4e688624
+          github-tag: families/running-units
+          location: running-units-recommended
+    - definition:
+        name: autosave-vanilla
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/Stronghold_Crusader_Autosave
+          github-sha: 48829ada82f52af07b97b1cb4feb66cc14053093
+          github-tag: families/autosave
+          location: autosave-vanilla
+    - definition:
+        name: autosave-recommended
+        version: 1.0.0
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/Stronghold_Crusader_Autosave
+          github-sha: 48829ada82f52af07b97b1cb4feb66cc14053093
+          github-tag: families/autosave
+          location: autosave-recommended
 # Modules
     - definition:
         name: aiv-troops-behaviour
