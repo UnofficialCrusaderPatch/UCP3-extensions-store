@@ -548,6 +548,17 @@ extensions:
           github-tag: main
           location: ucp3-fixes
     - definition:
+        name: ucp3-fixes
+        version: 0.2.5
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
+          github-tag: main
+          location: ucp3-fixes
+    - definition:
         name: scenario-settings-fix
         version: 0.1.1
         type: module
@@ -556,6 +567,17 @@ extensions:
           method: github
           url: Krarilotus/ucp3-fixes
           github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
+          location: scenario-settings-fix
+    - definition:
+        name: scenario-settings-fix
+        version: 0.1.2
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
           github-tag: main
           location: scenario-settings-fix
     - definition:
@@ -1028,9 +1050,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-workers
+          url: gynt/ucp-extension-workers
           github-sha: 0405ece86fe8940d7bcf10ba8fe6ce3ebe79fc68
-          github-tag: preview/gui-1.0.17-discovery-workers
+          github-tag: main
           location: workers-vanilla
     - definition:
         name: workers-recommended
@@ -1039,9 +1061,31 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-workers
+          url: gynt/ucp-extension-workers
           github-sha: 0405ece86fe8940d7bcf10ba8fe6ce3ebe79fc68
-          github-tag: preview/gui-1.0.17-discovery-workers
+          github-tag: main
+          location: workers-recommended
+    - definition:
+        name: workers-vanilla
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: gynt/ucp-extension-workers
+          github-sha: 585e2b2746eb1ed0f7d7e74d0e1675ff65f153cf
+          github-tag: main
+          location: workers-vanilla
+    - definition:
+        name: workers-recommended
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: gynt/ucp-extension-workers
+          github-sha: 585e2b2746eb1ed0f7d7e74d0e1675ff65f153cf
+          github-tag: main
           location: workers-recommended
     - definition:
         name: ai-ox-tethers-vanilla
@@ -1050,9 +1094,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-ai-ox-tethers
-          github-sha: 0757c85674d0e6577cb707f7370bdf78560d13f4
-          github-tag: families/ai-ox-tethers
+          url: gynt/ucp-extension-ai-ox-tethers
+          github-sha: 7e55a8559ef6f037599ecdf13b1f7ca6e59d7a7d
+          github-tag: main
           location: ai-ox-tethers-vanilla
     - definition:
         name: ai-ox-tethers-recommended
@@ -1061,9 +1105,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-ai-ox-tethers
-          github-sha: 0757c85674d0e6577cb707f7370bdf78560d13f4
-          github-tag: families/ai-ox-tethers
+          url: gynt/ucp-extension-ai-ox-tethers
+          github-sha: 7e55a8559ef6f037599ecdf13b1f7ca6e59d7a7d
+          github-tag: main
           location: ai-ox-tethers-recommended
     - definition:
         name: running-units-vanilla
@@ -1072,9 +1116,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-running-units
-          github-sha: 5c048b903284310284a78dcc72f6d27f4e688624
-          github-tag: families/running-units
+          url: gynt/ucp-extension-running-units
+          github-sha: 204aaee0242740303dbe64bff90a9dc4c968f1db
+          github-tag: main
           location: running-units-vanilla
     - definition:
         name: running-units-recommended
@@ -1083,9 +1127,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-running-units
-          github-sha: 5c048b903284310284a78dcc72f6d27f4e688624
-          github-tag: families/running-units
+          url: gynt/ucp-extension-running-units
+          github-sha: 204aaee0242740303dbe64bff90a9dc4c968f1db
+          github-tag: main
           location: running-units-recommended
     - definition:
         name: autosave-vanilla
@@ -1167,6 +1211,17 @@ extensions:
           github-tag: main
           location: hopfarm-limit-fix
     - definition:
+        name: hopfarm-limit-fix
+        version: 0.2.3
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
+          github-tag: main
+          location: hopfarm-limit-fix
+    - definition:
         name: worker-delivery-fix
         version: 0.2.2
         type: module
@@ -1175,6 +1230,17 @@ extensions:
           method: github
           url: Krarilotus/ucp3-fixes
           github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
+          location: worker-delivery-fix
+    - definition:
+        name: worker-delivery-fix
+        version: 0.2.3
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
           github-tag: main
           location: worker-delivery-fix
     - definition:
@@ -1199,6 +1265,17 @@ extensions:
           github-tag: main
           location: gatehouse-capture-fix
     - definition:
+        name: gatehouse-capture-fix
+        version: 0.2.3
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
+          github-tag: main
+          location: gatehouse-capture-fix
+    - definition:
         name: hunter-targeting-fix
         version: 0.2.2
         type: module
@@ -1207,6 +1284,17 @@ extensions:
           method: github
           url: Krarilotus/ucp3-fixes
           github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
+          github-tag: main
+          location: hunter-targeting-fix
+    - definition:
+        name: hunter-targeting-fix
+        version: 0.2.3
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
           github-tag: main
           location: hunter-targeting-fix
     - definition:
@@ -1459,9 +1547,19 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-citizens
+          url: gynt/ucp-extension-citizens
           github-sha: f2ae0e7096d8fe4c73ad95c7c5b1d6c8e4607611
-          github-tag: preview/gui-1.0.17-discovery-citizens
+          github-tag: main
+    - definition:
+        name: citizens
+        version: 1.0.3
+        type: module
+      contents:
+        source:
+          method: github
+          url: gynt/ucp-extension-citizens
+          github-sha: fe032363d2e3e959b2bbf24ffb6034a8dea812ff
+          github-tag: main
     - definition:
         name: custom-skirmish-trails
         version: 1.5.5
@@ -1469,9 +1567,19 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-custom-skirmish-trails
+          url: gynt/ucp-extension-custom-skirmish-trails
           github-sha: 11704681169dec9bf60ebdf316d7f326038a4724
-          github-tag: fix/chicken-refund
+          github-tag: main
+    - definition:
+        name: custom-skirmish-trails
+        version: 1.5.6
+        type: module
+      contents:
+        source:
+          method: github
+          url: gynt/ucp-extension-custom-skirmish-trails
+          github-sha: 2f6b0d13ef515f4edce8cc9bedc2b14f787c68f6
+          github-tag: main
     - definition:
         name: workers
         version: 0.0.2
@@ -1479,9 +1587,20 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-workers
+          url: gynt/ucp-extension-workers
           github-sha: 02825972b7bbc934c8210d11b78bab99809fa8ca
-          github-tag: preview/gui-1.0.17-discovery-workers
+          github-tag: main
+    - definition:
+        name: workers
+        version: 0.0.3
+        type: module
+      contents:
+        source:
+          method: github
+          url: gynt/ucp-extension-workers
+          github-sha: 585e2b2746eb1ed0f7d7e74d0e1675ff65f153cf
+          github-tag: main
+          location: module
     - definition:
         name: ai-ox-tethers
         version: 1.0.4
@@ -1492,6 +1611,17 @@ extensions:
           url: gynt/ucp-extension-ai-ox-tethers
           github-sha: 6b2e94d60dda033873f1675447d97b24c5c66ab9
           github-tag: main
+    - definition:
+        name: ai-ox-tethers
+        version: 1.0.5
+        type: module
+      contents:
+        source:
+          method: github
+          url: gynt/ucp-extension-ai-ox-tethers
+          github-sha: 7e55a8559ef6f037599ecdf13b1f7ca6e59d7a7d
+          github-tag: main
+          location: module
 
     - definition:
         type: module
@@ -1615,6 +1745,17 @@ extensions:
           github-tag: main
           location: full-minimap
     - definition:
+        name: full-minimap
+        version: 1.0.2
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
+          github-tag: main
+          location: full-minimap
+    - definition:
         name: chat
         version: 1.0.1
         type: module
@@ -1653,6 +1794,16 @@ extensions:
           method: github
           url: Krarilotus/ucp-extension-ally-deliveries
           github-sha: 1fd27a45983f7ed3eb023a24ae181241c91b2f2e
+          github-tag: main
+    - definition:
+        name: ally-deliveries
+        version: 1.0.2
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-ally-deliveries
+          github-sha: bb8e3dd61f963151deafa47bb1328909455a5c08
           github-tag: main
     - definition:
         name: custom-projectiles
