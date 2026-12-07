@@ -221,24 +221,24 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.7.1
+        version: 2.8.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c3097c6ae4259ccb58778ca60bc9cb511d4ca68f
+          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.17
+        version: 1.0.18
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c3097c6ae4259ccb58778ca60bc9cb511d4ca68f
+          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.7.1
+        version: 1.8.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c3097c6ae4259ccb58778ca60bc9cb511d4ca68f
+          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.7.1
+        version: 1.8.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c3097c6ae4259ccb58778ca60bc9cb511d4ca68f
+          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.7.1
+        version: 1.8.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c3097c6ae4259ccb58778ca60bc9cb511d4ca68f
+          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.15
+        version: 1.0.16
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c3097c6ae4259ccb58778ca60bc9cb511d4ca68f
+          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.7.1
+        version: 1.8.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c3097c6ae4259ccb58778ca60bc9cb511d4ca68f
+          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -1732,6 +1732,16 @@ extensions:
           method: github
           url: Krarilotus/extension-custom-hotkeys
           github-sha: 6d752f8b937f4454756937ed573a57fb0552b647
+          github-tag: fix/pan-held-in-panels
+    - definition:
+        name: custom-hotkeys
+        version: 0.3.4
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/extension-custom-hotkeys
+          github-sha: fe840544bdeb535ec4b4717e1b1ffa424f873676
           github-tag: fix/pan-held-in-panels
     - definition:
         name: full-minimap
