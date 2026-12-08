@@ -1943,6 +1943,16 @@ extensions:
           github-sha: e072e6bc543e47d6365a924ed0ec147bc70ca6de
           github-tag: feat/fair-everyone
     - definition:
+        name: custom-skirmish-trails
+        version: 1.6.2
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-custom-skirmish-trails
+          github-sha: 5a1b4277170584f6045c084b6a65c0de9a6dd34a
+          github-tag: feat/fair-everyone
+    - definition:
         name: scenario-events
         version: 0.2.1
         type: module
@@ -1952,6 +1962,16 @@ extensions:
           url: Krarilotus/ucp-extension-scenario-events
           github-sha: e7e81fd68d475a57d66aac26481b1ac878189edf
           github-tag: feat/fair-everyone
+    - definition:
+        name: scenario-events
+        version: 0.3.0
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-scenario-events
+          github-sha: ba9bd4be9794f52733fae687c9424a77b071659d
+          github-tag: feat/events
     - definition:
         name: workers
         version: 0.0.2
