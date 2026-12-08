@@ -221,13 +221,13 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.8.0
+        version: 2.8.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
+          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -238,7 +238,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
+          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -254,35 +254,35 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.8.0
+        version: 1.8.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
+          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.8.0
+        version: 1.8.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
+          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.8.0
+        version: 1.8.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
+          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
@@ -293,18 +293,18 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
+          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.8.0
+        version: 1.8.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1899fab4c6b6e6ddc59235aee4fb86bcb9bfd435
+          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -1580,6 +1580,26 @@ extensions:
           url: gynt/ucp-extension-custom-skirmish-trails
           github-sha: 2f6b0d13ef515f4edce8cc9bedc2b14f787c68f6
           github-tag: main
+    - definition:
+        name: custom-skirmish-trails
+        version: 1.6.1
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-custom-skirmish-trails
+          github-sha: e072e6bc543e47d6365a924ed0ec147bc70ca6de
+          github-tag: feat/fair-everyone
+    - definition:
+        name: scenario-events
+        version: 0.2.1
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp-extension-scenario-events
+          github-sha: e7e81fd68d475a57d66aac26481b1ac878189edf
+          github-tag: feat/fair-everyone
     - definition:
         name: workers
         version: 0.0.2
