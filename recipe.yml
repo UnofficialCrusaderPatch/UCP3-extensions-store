@@ -227,7 +227,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 89baea36f7326f22b12a27efbc89abe887523ead
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -260,7 +260,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 89baea36f7326f22b12a27efbc89abe887523ead
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
@@ -271,7 +271,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 89baea36f7326f22b12a27efbc89abe887523ead
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
@@ -282,18 +282,18 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 89baea36f7326f22b12a27efbc89abe887523ead
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.16
+        version: 1.0.17
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
@@ -304,7 +304,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 89baea36f7326f22b12a27efbc89abe887523ead
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
