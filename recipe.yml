@@ -314,9 +314,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ConqueringEurope_-Stronghold1_textures-
+          url: Monsterfisch/ConqueringEurope_-Stronghold1_textures-
           github-sha: 5125cee3430756cfe2ec88a08b8acc813b6044e6
-          github-tag: ucp3-integration
+          github-tag: main
     - definition:
         name: ConqueringArabia
         version: 1.0.4
@@ -1501,9 +1501,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ucp-extension-ui
+          url: gynt/ucp-extension-ui
           github-sha: d3a807cfee70308f707ea81ddb92ac8b1d375bd9
-          github-tag: test-d3a807cfee70
+          github-tag: main
     - definition:
         name: map-png
         version: 0.3.0
