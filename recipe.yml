@@ -221,13 +221,13 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.8.2
+        version: 2.9.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a73100348a49e71c563e0eeb7eb731d7639cade5
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.8.2
+        version: 1.9.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a73100348a49e71c563e0eeb7eb731d7639cade5
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.8.2
+        version: 1.9.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a73100348a49e71c563e0eeb7eb731d7639cade5
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.8.2
+        version: 1.9.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a73100348a49e71c563e0eeb7eb731d7639cade5
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.16
+        version: 1.0.17
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c0acf7c2f7bad5c2eef2090e5b4cb54bd84d3679
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.8.2
+        version: 1.9.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a73100348a49e71c563e0eeb7eb731d7639cade5
+          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -536,17 +536,6 @@ extensions:
           github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
           github-tag: main
           location: ucp3-fixes
-    - definition:
-        name: scenario-settings-fix
-        version: 0.1.1
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
-          github-tag: main
-          location: scenario-settings-fix
     - definition:
         name: scenario-settings-fix
         version: 0.1.2
@@ -1091,17 +1080,6 @@ extensions:
     # From 0.2.0 on, Hop Farm Counting Fix (by Daniel Fleger) is published from Krarilotus/ucp3-fixes.
     - definition:
         name: hopfarm-limit-fix
-        version: 0.2.2
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
-          github-tag: main
-          location: hopfarm-limit-fix
-    - definition:
-        name: hopfarm-limit-fix
         version: 0.2.3
         type: module
       contents:
@@ -1111,17 +1089,6 @@ extensions:
           github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
           github-tag: main
           location: hopfarm-limit-fix
-    - definition:
-        name: worker-delivery-fix
-        version: 0.2.2
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
-          github-tag: main
-          location: worker-delivery-fix
     - definition:
         name: worker-delivery-fix
         version: 0.2.3
@@ -1145,17 +1112,6 @@ extensions:
           github-tag: main
     - definition:
         name: gatehouse-capture-fix
-        version: 0.2.2
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
-          github-tag: main
-          location: gatehouse-capture-fix
-    - definition:
-        name: gatehouse-capture-fix
         version: 0.2.3
         type: module
       contents:
@@ -1165,17 +1121,6 @@ extensions:
           github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
           github-tag: main
           location: gatehouse-capture-fix
-    - definition:
-        name: hunter-targeting-fix
-        version: 0.2.2
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
-          github-tag: main
-          location: hunter-targeting-fix
     - definition:
         name: hunter-targeting-fix
         version: 0.2.3
@@ -1373,16 +1318,6 @@ extensions:
           github-tag: master
     - definition:
         name: citizens
-        version: 1.0.2
-        type: module
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-citizens
-          github-sha: f2ae0e7096d8fe4c73ad95c7c5b1d6c8e4607611
-          github-tag: main
-    - definition:
-        name: citizens
         version: 1.0.3
         type: module
       contents:
@@ -1393,34 +1328,24 @@ extensions:
           github-tag: main
     - definition:
         name: custom-skirmish-trails
-        version: 1.6.2
+        version: 1.6.3
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-custom-skirmish-trails
-          github-sha: 5a1b4277170584f6045c084b6a65c0de9a6dd34a
-          github-tag: feat/fair-everyone
+          github-sha: cfa8100cbd737ffbbfdfadbe6563723c0c715e0b
+          github-tag: feat/trail-memory
     - definition:
         name: scenario-events
-        version: 0.3.1
+        version: 0.3.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-scenario-events
-          github-sha: 756e2786b054fe67effa562ea57a90a04e241a19
+          github-sha: 524c472046db19c439aae8e263992e7232d0252e
           github-tag: fix/invasion
-    - definition:
-        name: workers
-        version: 0.0.2
-        type: module
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-workers
-          github-sha: 02825972b7bbc934c8210d11b78bab99809fa8ca
-          github-tag: main
     - definition:
         name: workers
         version: 0.0.3
@@ -1432,16 +1357,6 @@ extensions:
           github-sha: 585e2b2746eb1ed0f7d7e74d0e1675ff65f153cf
           github-tag: main
           location: module
-    - definition:
-        name: ai-ox-tethers
-        version: 1.0.4
-        type: module
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-ai-ox-tethers
-          github-sha: 6b2e94d60dda033873f1675447d97b24c5c66ab9
-          github-tag: main
     - definition:
         name: ai-ox-tethers
         version: 1.0.5
@@ -1594,16 +1509,6 @@ extensions:
           method: github
           url: gynt/ucp-extension-automarket
           github-sha: 9c1794f393fad855294da07375d69d20381c0cbf
-          github-tag: main
-    - definition:
-        name: ally-deliveries
-        version: 1.0.1
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp-extension-ally-deliveries
-          github-sha: 1fd27a45983f7ed3eb023a24ae181241c91b2f2e
           github-tag: main
     - definition:
         name: ally-deliveries
