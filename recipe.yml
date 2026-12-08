@@ -60,23 +60,23 @@ extensions:
           github-tag: main
     - definition:
         name: ApeX-AI-Behaviour
-        version: 1.4.0
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
-          url: Xander10alpha/extension-ApeX-AI-Behaviour
-          github-sha: 46048311f4230de20c603d0b966d8991678a1a6e
+          url: Krarilotus/extension-ApeX-AI-Behaviour
+          github-sha: d0703fb1bb064b23a7a994e1a49dd7bde60c3505
           github-tag: main
     - definition:
         name: ApeX-AI-Behaviour-Applied
-        version: 1.4.0
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Xander10alpha/extension-ApeX-AI-Behaviour-Applied
-          github-sha: 2568968ffd30e7c3590012bf45612adf6ca44c6d
+          github-sha: 571849820aa91191a4183c493dee245a12c22575
           github-tag: main
     - definition:
         name: Vanilla-Interpretation-Castles
