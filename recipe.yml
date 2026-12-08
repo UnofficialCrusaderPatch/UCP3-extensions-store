@@ -967,6 +967,17 @@ extensions:
           github-tag: main
           location: build-over-workers-vanilla
     - definition:
+        name: build-over-workers-vanilla
+        version: 1.1.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 9cd9e204040a589d3aec299a1333053cfbc1eb68
+          github-tag: feat/true-minimap-colours
+          location: build-over-workers-vanilla
+    - definition:
         name: build-over-workers-recommended
         version: 1.0.0
         type: plugin
@@ -976,6 +987,17 @@ extensions:
           url: Krarilotus/ucp3-fixes
           github-sha: ce76097618781980f4fcd657d65bed12e3799b95
           github-tag: main
+          location: build-over-workers-recommended
+    - definition:
+        name: build-over-workers-recommended
+        version: 1.1.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ucp3-fixes
+          github-sha: 9cd9e204040a589d3aec299a1333053cfbc1eb68
+          github-tag: feat/true-minimap-colours
           location: build-over-workers-recommended
     - definition:
         name: fixed-engineers-vanilla
