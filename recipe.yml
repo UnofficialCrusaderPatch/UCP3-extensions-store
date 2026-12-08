@@ -527,28 +527,6 @@ extensions:
           github-tag: main
     - definition:
         name: ucp3-fixes
-        version: 0.2.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 97a7fec827921c67ad8b81499d7b0b97559e6f48
-          github-tag: main
-          location: ucp3-fixes
-    - definition:
-        name: ucp3-fixes
-        version: 0.2.4
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
-          location: ucp3-fixes
-    - definition:
-        name: ucp3-fixes
         version: 0.2.5
         type: plugin
       contents:
@@ -649,28 +627,6 @@ extensions:
           location: improved-siegeengines-vanilla
     - definition:
         name: improved-siegeengines-recommended
-        version: 1.0.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/ImprovedSiegeengines
-          github-sha: f6eefcdc90aa21215b2ad432e07a41b71a4154f9
-          github-tag: main
-          location: improved-siegeengines-recommended
-    - definition:
-        name: improved-siegeengines-recommended
-        version: 1.0.2
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/ImprovedSiegeengines
-          github-sha: 926a1b0436f8d2a2970967d8ea23de65540d84bc
-          github-tag: main
-          location: improved-siegeengines-recommended
-    - definition:
-        name: improved-siegeengines-recommended
         version: 1.0.40
         type: plugin
       contents:
@@ -713,17 +669,6 @@ extensions:
           github-sha: 2618ff287b3fa17b043bc38c97e2cb9f303c61c4
           github-tag: chore/family-versions
           location: outpost-control-vanilla
-    - definition:
-        name: outpost-control-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/OutpostControl
-          github-sha: 3a7f76b3514535043ed6d20aed47a7ddf7c98e3a
-          github-tag: master
-          location: outpost-control-recommended
     - definition:
         name: outpost-control-recommended
         version: 1.0.23
@@ -1045,28 +990,6 @@ extensions:
           location: aivloader-recommended
     - definition:
         name: workers-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-workers
-          github-sha: 0405ece86fe8940d7bcf10ba8fe6ce3ebe79fc68
-          github-tag: main
-          location: workers-vanilla
-    - definition:
-        name: workers-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-workers
-          github-sha: 0405ece86fe8940d7bcf10ba8fe6ce3ebe79fc68
-          github-tag: main
-          location: workers-recommended
-    - definition:
-        name: workers-vanilla
         version: 1.0.1
         type: plugin
       contents:
@@ -1156,28 +1079,6 @@ extensions:
 # Modules
     - definition:
         name: aiv-troops-behaviour
-        version: 0.2.3
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: b20dad69257dc94dcfaf8a867a0848d1fccc3252
-          github-tag: main
-          location: aiv-troops-behaviour
-    - definition:
-        name: aiv-troops-behaviour
-        version: 0.2.5
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 30d2b4e62a701a577fe91f16e758fd40638e4bd2
-          github-tag: main
-          location: aiv-troops-behaviour
-    - definition:
-        name: aiv-troops-behaviour
         version: 0.3.3
         type: module
       contents:
@@ -1187,18 +1088,7 @@ extensions:
           github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
           github-tag: main
           location: aiv-troops-behaviour
-    - definition:
-        name: hopfarm-limit-fix
-        version: 0.1.2
-        type: module
-      contents:
-        source:
-          method: github
-          url: DanielFleger/ucp3-fixes
-          github-sha: 63219fdeb152f88a17f2ac46040079017fe1251d
-          github-tag: main
-          location: hopfarm-limit-fix
-    # From 0.2.0 on, Hop Farm Counting Fix (by Daniel Fleger) is published from Krarilotus/ucp3-fixes; 0.1.2 stays from DanielFleger/ucp3-fixes.
+    # From 0.2.0 on, Hop Farm Counting Fix (by Daniel Fleger) is published from Krarilotus/ucp3-fixes.
     - definition:
         name: hopfarm-limit-fix
         version: 0.2.2
@@ -1391,16 +1281,6 @@ extensions:
           github-sha: 6e75ad528a7eca06060766a4fe671d488e4f3170
           github-tag: main
     - definition:
-        name: gmResourceModifier
-        version: 0.2.0
-        type: module
-      contents:
-        source:
-          method: github
-          url: TheRedDaemon/ucp_gmResourceModifier
-          github-sha: 019039afcb29f3806aa30c7157ae5a1253c06673
-          github-tag: main
-    - definition:
         name: graphicsApiReplacer
         version: 1.3.0
         type: module
@@ -1410,45 +1290,6 @@ extensions:
           url: Krarilotus/ucp_graphicsApiReplacer
           github-sha: 9ef51adedb026abad4a89bd8ba0109446be69c06
           github-tag: perf/contiguous-frame-copy
-          rebuild-on-source-change: true
-    - definition:
-        name: interface-visual-fixes
-        version: 0.1.5
-        type: module
-      contents:
-        tag-locales:
-          en:
-            bugfixes: Bug fixes
-            interface: Interface
-          de:
-            bugfixes: Fehlerkorrekturen
-            interface: Oberfläche
-          fr:
-            bugfixes: Corrections
-            interface: Interface
-          ru:
-            bugfixes: Исправления
-            interface: Интерфейс
-          hu:
-            bugfixes: Hibajavítások
-            interface: Kezelőfelület
-          tr:
-            bugfixes: Hata düzeltmeleri
-            interface: Arayüz
-          ch:
-            bugfixes: 错误修复
-            interface: 界面
-          es:
-            bugfixes: Correcciones
-            interface: Interfaz
-          fa:
-            bugfixes: رفع اشکال
-            interface: رابط کاربری
-        source:
-          method: github
-          url: Krarilotus/extension-interface-visual-fixes
-          github-sha: 99d09b7f914e6cc5b209a3dc8c59d47c8595a07f
-          github-tag: main
           rebuild-on-source-change: true
     - definition:
         name: interface-visual-fixes
@@ -1490,16 +1331,6 @@ extensions:
           url: UnofficialCrusaderPatch/ucp_textResourceModifier
           github-sha: 653c3d769ede77d4a6609020aaef419e25b7db8b
           github-tag: dev
-    - definition:
-        name: textResourceModifier
-        version: 0.3.0
-        type: module
-      contents:
-        source:
-          method: github
-          url: TheRedDaemon/ucp_textResourceModifier
-          github-sha: 5ab58faf03c47c16f7b23cb6bc651317edf23728
-          github-tag: main
     - definition:
         name: ucp2-legacy
         version: 2.15.5
@@ -1562,36 +1393,6 @@ extensions:
           github-tag: main
     - definition:
         name: custom-skirmish-trails
-        version: 1.5.5
-        type: module
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-custom-skirmish-trails
-          github-sha: 11704681169dec9bf60ebdf316d7f326038a4724
-          github-tag: main
-    - definition:
-        name: custom-skirmish-trails
-        version: 1.5.6
-        type: module
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-custom-skirmish-trails
-          github-sha: 2f6b0d13ef515f4edce8cc9bedc2b14f787c68f6
-          github-tag: main
-    - definition:
-        name: custom-skirmish-trails
-        version: 1.6.1
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp-extension-custom-skirmish-trails
-          github-sha: e072e6bc543e47d6365a924ed0ec147bc70ca6de
-          github-tag: feat/fair-everyone
-    - definition:
-        name: custom-skirmish-trails
         version: 1.6.2
         type: module
       contents:
@@ -1600,26 +1401,6 @@ extensions:
           url: Krarilotus/ucp-extension-custom-skirmish-trails
           github-sha: 5a1b4277170584f6045c084b6a65c0de9a6dd34a
           github-tag: feat/fair-everyone
-    - definition:
-        name: scenario-events
-        version: 0.2.1
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp-extension-scenario-events
-          github-sha: e7e81fd68d475a57d66aac26481b1ac878189edf
-          github-tag: feat/fair-everyone
-    - definition:
-        name: scenario-events
-        version: 0.3.0
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp-extension-scenario-events
-          github-sha: ba9bd4be9794f52733fae687c9424a77b071659d
-          github-tag: feat/events
     - definition:
         name: scenario-events
         version: 0.3.1
@@ -1735,16 +1516,6 @@ extensions:
           github-tag: main
     - definition:
         name: audio-fixes
-        version: 0.1.1
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/extension-audio-fixes
-          github-sha: c17ff7d06499f581ac1cff73ddca7916333956b4
-          github-tag: main
-    - definition:
-        name: audio-fixes
         version: 0.2.0
         type: module
       contents:
@@ -1775,16 +1546,6 @@ extensions:
           github-tag: main
     - definition:
         name: custom-hotkeys
-        version: 0.3.3
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/extension-custom-hotkeys
-          github-sha: 6d752f8b937f4454756937ed573a57fb0552b647
-          github-tag: fix/pan-held-in-panels
-    - definition:
-        name: custom-hotkeys
         version: 0.3.4
         type: module
       contents:
@@ -1793,17 +1554,6 @@ extensions:
           url: Krarilotus/extension-custom-hotkeys
           github-sha: fe840544bdeb535ec4b4717e1b1ffa424f873676
           github-tag: fix/pan-held-in-panels
-    - definition:
-        name: full-minimap
-        version: 1.0.1
-        type: module
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: 8b919253d09b607497587375b7d6176f2d9e451a
-          github-tag: main
-          location: full-minimap
     - definition:
         name: full-minimap
         version: 1.0.2
