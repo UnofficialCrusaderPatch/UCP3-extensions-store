@@ -616,17 +616,6 @@ extensions:
 # Module families: each Vanilla root and its Recommended preset are pinned to the same commit.
     - definition:
         name: attack-move-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/AttackMove
-          github-sha: 4ba4cb64049aecd80062fd426b191ebffd2fd81c
-          github-tag: main
-          location: attack-move-vanilla
-    - definition:
-        name: attack-move-vanilla
         version: 1.0.4
         type: plugin
       contents:
@@ -638,17 +627,6 @@ extensions:
           location: attack-move-vanilla
     - definition:
         name: attack-move-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/AttackMove
-          github-sha: 4ba4cb64049aecd80062fd426b191ebffd2fd81c
-          github-tag: main
-          location: attack-move-recommended
-    - definition:
-        name: attack-move-recommended
         version: 1.0.4
         type: plugin
       contents:
@@ -658,17 +636,6 @@ extensions:
           github-sha: 994a511686f373ce3157506cdbccae84ce6142cb
           github-tag: chore/family-versions
           location: attack-move-recommended
-    - definition:
-        name: improved-siegeengines-vanilla
-        version: 1.0.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/ImprovedSiegeengines
-          github-sha: f6eefcdc90aa21215b2ad432e07a41b71a4154f9
-          github-tag: main
-          location: improved-siegeengines-vanilla
     - definition:
         name: improved-siegeengines-vanilla
         version: 1.0.40
@@ -704,17 +671,6 @@ extensions:
           location: improved-siegeengines-recommended
     - definition:
         name: improved-siegeengines-recommended
-        version: 1.0.3
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/ImprovedSiegeengines
-          github-sha: b63d38ec5f3f091889e9458f691da2234954556e
-          github-tag: main
-          location: improved-siegeengines-recommended
-    - definition:
-        name: improved-siegeengines-recommended
         version: 1.0.40
         type: plugin
       contents:
@@ -726,17 +682,6 @@ extensions:
           location: improved-siegeengines-recommended
     - definition:
         name: improved-tunnelers-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/ImprovedTunnelers
-          github-sha: 6d0b681a8eace7817dce931b408cb72008a1279f
-          github-tag: main
-          location: improved-tunnelers-vanilla
-    - definition:
-        name: improved-tunnelers-vanilla
         version: 1.7.17
         type: plugin
       contents:
@@ -748,17 +693,6 @@ extensions:
           location: improved-tunnelers-vanilla
     - definition:
         name: improved-tunnelers-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/ImprovedTunnelers
-          github-sha: 6d0b681a8eace7817dce931b408cb72008a1279f
-          github-tag: main
-          location: improved-tunnelers-recommended
-    - definition:
-        name: improved-tunnelers-recommended
         version: 1.7.17
         type: plugin
       contents:
@@ -768,17 +702,6 @@ extensions:
           github-sha: 023714b67cbe8b17d9c5ae344292d9752e19b181
           github-tag: chore/family-versions
           location: improved-tunnelers-recommended
-    - definition:
-        name: outpost-control-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/OutpostControl
-          github-sha: 3a7f76b3514535043ed6d20aed47a7ddf7c98e3a
-          github-tag: master
-          location: outpost-control-vanilla
     - definition:
         name: outpost-control-vanilla
         version: 1.0.23
@@ -803,17 +726,6 @@ extensions:
           location: outpost-control-recommended
     - definition:
         name: outpost-control-recommended
-        version: 1.0.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/OutpostControl
-          github-sha: c3a4e123d0c9740f391789a6b4b2c4a7bc71f5bc
-          github-tag: master
-          location: outpost-control-recommended
-    - definition:
-        name: outpost-control-recommended
         version: 1.0.23
         type: plugin
       contents:
@@ -825,17 +737,6 @@ extensions:
           location: outpost-control-recommended
     - definition:
         name: smarter-buildings-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/smarter-buildings
-          github-sha: 57733966fa0412eb021bcf77ada733fdbfa192f1
-          github-tag: main
-          location: smarter-buildings-vanilla
-    - definition:
-        name: smarter-buildings-vanilla
         version: 1.0.15
         type: plugin
       contents:
@@ -845,17 +746,6 @@ extensions:
           github-sha: c578e33aae02b68895a675ce854884ba2fa5d011
           github-tag: chore/family-versions
           location: smarter-buildings-vanilla
-    - definition:
-        name: smarter-buildings-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/smarter-buildings
-          github-sha: 57733966fa0412eb021bcf77ada733fdbfa192f1
-          github-tag: main
-          location: smarter-buildings-recommended
     - definition:
         name: smarter-buildings-recommended
         version: 1.0.15
@@ -869,17 +759,6 @@ extensions:
           location: smarter-buildings-recommended
     - definition:
         name: smarter-gatehouses-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/SmarterGatehouses
-          github-sha: 9d7a504ed9f28c287fcea7e3c6a7c4df269f1cad
-          github-tag: main
-          location: smarter-gatehouses-vanilla
-    - definition:
-        name: smarter-gatehouses-vanilla
         version: 1.0.12
         type: plugin
       contents:
@@ -889,17 +768,6 @@ extensions:
           github-sha: 509689fd40dcf8f01027dc725f3fa55338d2662a
           github-tag: chore/family-versions
           location: smarter-gatehouses-vanilla
-    - definition:
-        name: smarter-gatehouses-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/SmarterGatehouses
-          github-sha: 9d7a504ed9f28c287fcea7e3c6a7c4df269f1cad
-          github-tag: main
-          location: smarter-gatehouses-recommended
     - definition:
         name: smarter-gatehouses-recommended
         version: 1.0.12
@@ -913,17 +781,6 @@ extensions:
           location: smarter-gatehouses-recommended
     - definition:
         name: smarter-pathing-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/SmarterPathing
-          github-sha: dc7d89ce90f3350656079bed83d744ce6a1e5b64
-          github-tag: main
-          location: smarter-pathing-vanilla
-    - definition:
-        name: smarter-pathing-vanilla
         version: 1.0.7
         type: plugin
       contents:
@@ -933,17 +790,6 @@ extensions:
           github-sha: d066846602faed812c544fe73d331e95fad2f3a4
           github-tag: chore/family-versions
           location: smarter-pathing-vanilla
-    - definition:
-        name: smarter-pathing-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/SmarterPathing
-          github-sha: dc7d89ce90f3350656079bed83d744ce6a1e5b64
-          github-tag: main
-          location: smarter-pathing-recommended
     - definition:
         name: smarter-pathing-recommended
         version: 1.0.7
@@ -957,17 +803,6 @@ extensions:
           location: smarter-pathing-recommended
     - definition:
         name: smarter-recruits-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/smarter-recruits
-          github-sha: 2785c3a1e8cbce3b8066bb6c1f31789e3c3951e9
-          github-tag: main
-          location: smarter-recruits-vanilla
-    - definition:
-        name: smarter-recruits-vanilla
         version: 1.0.15
         type: plugin
       contents:
@@ -977,17 +812,6 @@ extensions:
           github-sha: 77326ba86cbec254f269b4fc4c0f311c5b899580
           github-tag: chore/family-versions
           location: smarter-recruits-vanilla
-    - definition:
-        name: smarter-recruits-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/smarter-recruits
-          github-sha: 2785c3a1e8cbce3b8066bb6c1f31789e3c3951e9
-          github-tag: main
-          location: smarter-recruits-recommended
     - definition:
         name: smarter-recruits-recommended
         version: 1.0.15
@@ -1001,17 +825,6 @@ extensions:
           location: smarter-recruits-recommended
     - definition:
         name: smarter-walls-vanilla
-        version: 1.0.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/SmarterWalls
-          github-sha: cc0c890e3fc9e1887f047f830c1698c7e96b0565
-          github-tag: master
-          location: smarter-walls-vanilla
-    - definition:
-        name: smarter-walls-vanilla
         version: 1.0.26
         type: plugin
       contents:
@@ -1021,17 +834,6 @@ extensions:
           github-sha: c7405144c7604eb9adf73aae26be691559482b78
           github-tag: chore/family-versions
           location: smarter-walls-vanilla
-    - definition:
-        name: smarter-walls-recommended
-        version: 1.0.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/SmarterWalls
-          github-sha: cc0c890e3fc9e1887f047f830c1698c7e96b0565
-          github-tag: master
-          location: smarter-walls-recommended
     - definition:
         name: smarter-walls-recommended
         version: 1.0.26
@@ -1045,17 +847,6 @@ extensions:
           location: smarter-walls-recommended
     - definition:
         name: themed-buildings-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/ThemedBuildings
-          github-sha: 1f049277c45e6d5521d6684d335c26c55b91dd1f
-          github-tag: master
-          location: themed-buildings-vanilla
-    - definition:
-        name: themed-buildings-vanilla
         version: 1.0.6
         type: plugin
       contents:
@@ -1067,17 +858,6 @@ extensions:
           location: themed-buildings-vanilla
     - definition:
         name: themed-buildings-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/ThemedBuildings
-          github-sha: 1f049277c45e6d5521d6684d335c26c55b91dd1f
-          github-tag: master
-          location: themed-buildings-recommended
-    - definition:
-        name: themed-buildings-recommended
         version: 1.0.6
         type: plugin
       contents:
@@ -1087,17 +867,6 @@ extensions:
           github-sha: a7e1e2506993ab327f3b34096f958b9f25cfd66a
           github-tag: chore/family-versions
           location: themed-buildings-recommended
-    - definition:
-        name: map-editor-improvements-vanilla
-        version: 1.0.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/MapEditorImprovements
-          github-sha: 4e92d6a7607f8fa47baae69be9150ba99668d83c
-          github-tag: main
-          location: map-editor-improvements-vanilla
     - definition:
         name: map-editor-improvements-vanilla
         version: 1.0.92
@@ -1109,17 +878,6 @@ extensions:
           github-sha: 30082a0d0e8fc1d3b708d8881f5c033928a514ab
           github-tag: fix/keep-crests-zoom
           location: map-editor-improvements-vanilla
-    - definition:
-        name: map-editor-improvements-recommended
-        version: 1.0.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/MapEditorImprovements
-          github-sha: 4e92d6a7607f8fa47baae69be9150ba99668d83c
-          github-tag: main
-          location: map-editor-improvements-recommended
     - definition:
         name: map-editor-improvements-recommended
         version: 1.0.92
@@ -1199,17 +957,6 @@ extensions:
           location: aiv-troops-behaviour-recommended
     - definition:
         name: build-over-workers-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
-          github-tag: main
-          location: build-over-workers-vanilla
-    - definition:
-        name: build-over-workers-vanilla
         version: 1.1.1
         type: plugin
       contents:
@@ -1219,17 +966,6 @@ extensions:
           github-sha: 9cd9e204040a589d3aec299a1333053cfbc1eb68
           github-tag: feat/true-minimap-colours
           location: build-over-workers-vanilla
-    - definition:
-        name: build-over-workers-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ucp3-fixes
-          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
-          github-tag: main
-          location: build-over-workers-recommended
     - definition:
         name: build-over-workers-recommended
         version: 1.1.1
@@ -1287,17 +1023,6 @@ extensions:
           location: aic-tactics-recommended
     - definition:
         name: aivloader-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: UnofficialCrusaderPatch/extension-aivloader
-          github-sha: c072ff9ce09e192b8816f1b493a35be1b42ee9ee
-          github-tag: main
-          location: aivloader-vanilla
-    - definition:
-        name: aivloader-vanilla
         version: 1.1.0
         type: plugin
       contents:
@@ -1307,17 +1032,6 @@ extensions:
           github-sha: 754b4801440b606caf09580d10bbfc0ee4acfccc
           github-tag: chore/family-versions
           location: aivloader-vanilla
-    - definition:
-        name: aivloader-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: UnofficialCrusaderPatch/extension-aivloader
-          github-sha: c072ff9ce09e192b8816f1b493a35be1b42ee9ee
-          github-tag: main
-          location: aivloader-recommended
     - definition:
         name: aivloader-recommended
         version: 1.1.0
@@ -1375,17 +1089,6 @@ extensions:
           location: workers-recommended
     - definition:
         name: ai-ox-tethers-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-ai-ox-tethers
-          github-sha: 7e55a8559ef6f037599ecdf13b1f7ca6e59d7a7d
-          github-tag: main
-          location: ai-ox-tethers-vanilla
-    - definition:
-        name: ai-ox-tethers-vanilla
         version: 1.0.5
         type: plugin
       contents:
@@ -1395,17 +1098,6 @@ extensions:
           github-sha: f22667f212f1e88373677aea1093df581d64f3f6
           github-tag: chore/family-versions
           location: ai-ox-tethers-vanilla
-    - definition:
-        name: ai-ox-tethers-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-ai-ox-tethers
-          github-sha: 7e55a8559ef6f037599ecdf13b1f7ca6e59d7a7d
-          github-tag: main
-          location: ai-ox-tethers-recommended
     - definition:
         name: ai-ox-tethers-recommended
         version: 1.0.5
@@ -1419,17 +1111,6 @@ extensions:
           location: ai-ox-tethers-recommended
     - definition:
         name: running-units-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-running-units
-          github-sha: 204aaee0242740303dbe64bff90a9dc4c968f1db
-          github-tag: main
-          location: running-units-vanilla
-    - definition:
-        name: running-units-vanilla
         version: 1.0.4
         type: plugin
       contents:
@@ -1441,17 +1122,6 @@ extensions:
           location: running-units-vanilla
     - definition:
         name: running-units-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: gynt/ucp-extension-running-units
-          github-sha: 204aaee0242740303dbe64bff90a9dc4c968f1db
-          github-tag: main
-          location: running-units-recommended
-    - definition:
-        name: running-units-recommended
         version: 1.0.4
         type: plugin
       contents:
@@ -1461,17 +1131,6 @@ extensions:
           github-sha: c9fa9f92adf529da6d81a19161af0ba535ebd64f
           github-tag: chore/family-versions
           location: running-units-recommended
-    - definition:
-        name: autosave-vanilla
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/Stronghold_Crusader_Autosave
-          github-sha: 3abf1a3bb9286e1697ab7af092818608c946bc52
-          github-tag: main
-          location: autosave-vanilla
     - definition:
         name: autosave-vanilla
         version: 1.0.4
@@ -1483,17 +1142,6 @@ extensions:
           github-sha: 8334ee040f3912801dd5d4bbb4175ce27b6fc5d3
           github-tag: chore/family-versions
           location: autosave-vanilla
-    - definition:
-        name: autosave-recommended
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/Stronghold_Crusader_Autosave
-          github-sha: 3abf1a3bb9286e1697ab7af092818608c946bc52
-          github-tag: main
-          location: autosave-recommended
     - definition:
         name: autosave-recommended
         version: 1.0.4
