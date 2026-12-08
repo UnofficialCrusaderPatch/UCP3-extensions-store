@@ -70,13 +70,13 @@ extensions:
           github-tag: main
     - definition:
         name: ApeX-AI-Behaviour-Applied
-        version: 1.4.0
+        version: 1.4.1
         type: plugin
       contents:
         source:
           method: github
           url: Xander10alpha/extension-ApeX-AI-Behaviour-Applied
-          github-sha: 2568968ffd30e7c3590012bf45612adf6ca44c6d
+          github-sha: 571849820aa91191a4183c493dee245a12c22575
           github-tag: main
     - definition:
         name: Vanilla-Interpretation-Castles
