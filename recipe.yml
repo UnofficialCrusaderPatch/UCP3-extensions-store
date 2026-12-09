@@ -1467,7 +1467,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/extension-custom-hotkeys
-          github-sha: 6c1d384825c2be1ab7da6ddeda975a4f5f01cf58
+          github-sha: cbeeb6056075f084038a800e613d47d0dc4f6f4a
           github-tag: fix/pan-held-in-panels
     - definition:
         name: full-minimap
