@@ -210,36 +210,36 @@ extensions:
           github-tag: main
     - definition:
         name: ConqueringChristmas
-        version: 1.0.3
+        version: 1.0.4
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/ConqueringChristmas_-Stronghold1_textures-with-snow-
-          github-sha: 3d1815238fd3e3cd5050eeead9299a1b58908f5c
-          github-tag: main
+          url: Krarilotus/ConqueringChristmas_-Stronghold1_textures-with-snow-
+          github-sha: 35959515bee6d057901325253cdfed51f4c1b087
+          github-tag: chore/map-weather-1.0
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.9.1
+        version: 2.9.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
-          github-tag: ucp3
+          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
+          github-tag: release/2.9.2-candidate
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.19
+        version: 1.0.20
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a73100348a49e71c563e0eeb7eb731d7639cade5
-          github-tag: ucp3
+          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
+          github-tag: release/2.9.2-candidate
           location: ChristmasCalendar-AI
     - definition:
         name: ChristmasCalendar-Balance
@@ -254,58 +254,58 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.9.1
+        version: 1.9.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
-          github-tag: ucp3
+          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
+          github-tag: release/2.9.2-candidate
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.9.1
+        version: 1.9.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
-          github-tag: ucp3
+          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
+          github-tag: release/2.9.2-candidate
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.9.1
+        version: 1.9.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
-          github-tag: ucp3
+          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
+          github-tag: release/2.9.2-candidate
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.17
+        version: 1.0.18
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
-          github-tag: ucp3
+          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
+          github-tag: release/2.9.2-candidate
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.9.1
+        version: 1.9.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 50f3ce602a9c25335982507ecc3a5166b7810d0f
-          github-tag: ucp3
+          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
+          github-tag: release/2.9.2-candidate
           location: ChristmasCalendar-Story
     - definition:
         name: ConqueringEurope
@@ -527,58 +527,58 @@ extensions:
           github-tag: main
     - definition:
         name: ucp3-fixes
-        version: 0.2.5
+        version: 1.0.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: ucp3-fixes
     - definition:
         name: scenario-settings-fix
-        version: 0.1.2
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: scenario-settings-fix
     - definition:
         name: ucp3-basics
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: c567a2c1e116ed647d1414d020d3cc51b060c60c
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: ucp3-basics
     - definition:
         name: ucp3-basics-fixes
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: c567a2c1e116ed647d1414d020d3cc51b060c60c
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: ucp3-basics-fixes
     - definition:
         name: ucp3-recommended
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: c567a2c1e116ed647d1414d020d3cc51b060c60c
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: ucp3-recommended
 # Module families: each Vanilla root and its Recommended preset are pinned to the same commit.
     - definition:
@@ -814,80 +814,80 @@ extensions:
           location: map-editor-improvements-vanilla
     - definition:
         name: map-editor-improvements-recommended
-        version: 1.0.92
+        version: 1.0.93
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: 30082a0d0e8fc1d3b708d8881f5c033928a514ab
-          github-tag: fix/keep-crests-zoom
+          github-sha: e58d3f1770a9f7b1ed3594c90634b140153601b7
+          github-tag: store/recommended-hotkeys-1.0
           location: map-editor-improvements-recommended
     - definition:
         name: audio-fixes-vanilla
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-audio-fixes
-          github-sha: b5f6870a3504c3a9dcbdaaef75beb96e483bb1a5
-          github-tag: main
+          github-sha: b78e9f6dc7437f74072ea80af72ba08b08edc180
+          github-tag: chore/version-matches-family
           location: audio-fixes-vanilla
     - definition:
         name: audio-fixes-recommended
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-audio-fixes
-          github-sha: b5f6870a3504c3a9dcbdaaef75beb96e483bb1a5
-          github-tag: main
+          github-sha: b78e9f6dc7437f74072ea80af72ba08b08edc180
+          github-tag: chore/version-matches-family
           location: audio-fixes-recommended
     - definition:
         name: interface-visual-fixes-vanilla
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-interface-visual-fixes
-          github-sha: 2caee1c2c6fe635dd8b3c9f84eb5c7167406af1e
-          github-tag: main
+          github-sha: 16809dad9a905d4d8a8592b5149797dd3b22260d
+          github-tag: chore/version-matches-family
           location: interface-visual-fixes-vanilla
     - definition:
         name: interface-visual-fixes-recommended
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-interface-visual-fixes
-          github-sha: 2caee1c2c6fe635dd8b3c9f84eb5c7167406af1e
-          github-tag: main
+          github-sha: 16809dad9a905d4d8a8592b5149797dd3b22260d
+          github-tag: chore/version-matches-family
           location: interface-visual-fixes-recommended
     - definition:
         name: aiv-troops-behaviour-vanilla
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: aiv-troops-behaviour-vanilla
     - definition:
         name: aiv-troops-behaviour-recommended
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: aiv-troops-behaviour-recommended
     - definition:
         name: build-over-workers-vanilla
@@ -913,47 +913,47 @@ extensions:
           location: build-over-workers-recommended
     - definition:
         name: fixed-engineers-vanilla
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: fixed-engineers-vanilla
     - definition:
         name: fixed-engineers-recommended
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: ce76097618781980f4fcd657d65bed12e3799b95
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: fixed-engineers-recommended
     - definition:
         name: aic-tactics-vanilla
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
-          url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: 240015e8711232d50c95663a604e9dad425b77d9
-          github-tag: main
+          url: Krarilotus/extension-aic-tactics
+          github-sha: 94a0d51c0b5d2f9262e75905dbeb208af45a2e90
+          github-tag: fix/patrol-stations
           location: aic-tactics-vanilla
     - definition:
         name: aic-tactics-recommended
-        version: 1.0.0
+        version: 1.0.1
         type: plugin
       contents:
         source:
           method: github
-          url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: 240015e8711232d50c95663a604e9dad425b77d9
-          github-tag: main
+          url: Krarilotus/extension-aic-tactics
+          github-sha: 94a0d51c0b5d2f9262e75905dbeb208af45a2e90
+          github-tag: fix/patrol-stations
           location: aic-tactics-recommended
     - definition:
         name: aivloader-vanilla
@@ -979,25 +979,25 @@ extensions:
           location: aivloader-recommended
     - definition:
         name: workers-vanilla
-        version: 1.0.1
+        version: 0.0.3
         type: plugin
       contents:
         source:
           method: github
-          url: gynt/ucp-extension-workers
-          github-sha: 585e2b2746eb1ed0f7d7e74d0e1675ff65f153cf
-          github-tag: main
+          url: Krarilotus/ucp-extension-workers
+          github-sha: 0c687e24e9ae3e3d9d2dbcd4e318af6fe52a4f2a
+          github-tag: chore/version-matches-family
           location: workers-vanilla
     - definition:
         name: workers-recommended
-        version: 1.0.1
+        version: 0.0.3
         type: plugin
       contents:
         source:
           method: github
-          url: gynt/ucp-extension-workers
-          github-sha: 585e2b2746eb1ed0f7d7e74d0e1675ff65f153cf
-          github-tag: main
+          url: Krarilotus/ucp-extension-workers
+          github-sha: 0c687e24e9ae3e3d9d2dbcd4e318af6fe52a4f2a
+          github-tag: chore/version-matches-family
           location: workers-recommended
     - definition:
         name: ai-ox-tethers-vanilla
@@ -1068,80 +1068,80 @@ extensions:
 # Modules
     - definition:
         name: aiv-troops-behaviour
-        version: 0.3.3
+        version: 1.0.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: aiv-troops-behaviour
     # From 0.2.0 on, Hop Farm Counting Fix (by Daniel Fleger) is published from Krarilotus/ucp3-fixes.
     - definition:
         name: hopfarm-limit-fix
-        version: 0.2.3
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: hopfarm-limit-fix
     - definition:
         name: worker-delivery-fix
-        version: 0.2.3
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: worker-delivery-fix
     - definition:
         name: map-layer-fixes
-        version: 0.1.4
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-map-layer-fixes
-          github-sha: f5e360d92dd0d6f14c7b0172d28611d9b68cde5d
-          github-tag: main
+          github-sha: cac3bd72b7363a03a445e1ee92827443a1f0f51f
+          github-tag: chore/version-1.0
     - definition:
         name: gatehouse-capture-fix
-        version: 0.2.3
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: gatehouse-capture-fix
     - definition:
         name: hunter-targeting-fix
-        version: 0.2.3
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 137b7bb98c77603e62f2cc5471bb6f102e8b7745
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: hunter-targeting-fix
     - definition:
         name: fixed-engineers
-        version: 0.3.1
+        version: 1.0.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 19f22d2e3b7b93e059cedee61bd2a3c2bec22f0c
-          github-tag: main
+          github-sha: a1165c0259f3f8d7e93d0adccf1366521f2dc48d
+          github-tag: feat/true-minimap-colours
           location: fixed-engineers
     - definition:
         name: build-over-workers
@@ -1238,14 +1238,14 @@ extensions:
           rebuild-on-source-change: true
     - definition:
         name: interface-visual-fixes
-        version: 0.2.3
+        version: 1.0.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-interface-visual-fixes
-          github-sha: 94e9cfc30db2a079e0bc7414fbaea3ee03502732
-          github-tag: main
+          github-sha: 16809dad9a905d4d8a8592b5149797dd3b22260d
+          github-tag: chore/version-matches-family
     - definition:
         name: maploader
         version: 1.1.0
@@ -1328,23 +1328,23 @@ extensions:
           github-tag: main
     - definition:
         name: custom-skirmish-trails
-        version: 1.6.3
+        version: 1.6.4
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-custom-skirmish-trails
-          github-sha: cfa8100cbd737ffbbfdfadbe6563723c0c715e0b
+          github-sha: f0eb513b262dc7f5997b5d5c318af251ee9aef37
           github-tag: feat/trail-memory
     - definition:
         name: scenario-events
-        version: 0.3.2
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-scenario-events
-          github-sha: 524c472046db19c439aae8e263992e7232d0252e
+          github-sha: aa9545dc074aaaa9dce34145bc8bca57e1fd1535
           github-tag: fix/invasion
     - definition:
         name: workers
@@ -1391,13 +1391,13 @@ extensions:
           github-tag: main
     - definition:
         name: cffi
-        version: 1.0.0
+        version: 1.0.1
         type: module
       contents:
         source:
           method: github
           url: gynt/ucp-extension-cffi
-          github-sha: 80c70e2c6b423742b682d78810b703d49c4c6410
+          github-sha: ce203105454fffba5da4c511dea12b69af35335a
           github-tag: main
     - definition:
         name: luajit
@@ -1421,24 +1421,24 @@ extensions:
           github-tag: main
     - definition:
         name: map-png
-        version: 0.3.0
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-png
-          github-sha: 0ae8bceaaf788cb6420063693569c6d57520d447
-          github-tag: main
+          github-sha: 1325ef82e07d653caf3b3d5f4b199c0c5d0fedd2
+          github-tag: chore/version-1.0
     - definition:
         name: audio-fixes
-        version: 0.2.0
+        version: 1.0.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-audio-fixes
-          github-sha: 48997dd1367bfdff7a335b5defe93cc45ab395f0
-          github-tag: main
+          github-sha: b78e9f6dc7437f74072ea80af72ba08b08edc180
+          github-tag: chore/version-matches-family
     - definition:
         name: steam-multiplayer
         type: module
@@ -1461,13 +1461,13 @@ extensions:
           github-tag: main
     - definition:
         name: custom-hotkeys
-        version: 0.3.4
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-custom-hotkeys
-          github-sha: fe840544bdeb535ec4b4717e1b1ffa424f873676
+          github-sha: 6c1d384825c2be1ab7da6ddeda975a4f5f01cf58
           github-tag: fix/pan-held-in-panels
     - definition:
         name: full-minimap
@@ -1492,14 +1492,14 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 0.0.36
+        version: 1.0.1
         type: module
       contents:
         source:
           method: github
-          url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: f622cb32b7afe739684c350c5c7851960b645af4
-          github-tag: main
+          url: Krarilotus/extension-aic-tactics
+          github-sha: 94a0d51c0b5d2f9262e75905dbeb208af45a2e90
+          github-tag: fix/patrol-stations
     - definition:
         name: automarket
         version: 1.1.1
@@ -1532,24 +1532,24 @@ extensions:
           github-tag: main
     - definition:
         name: map-render
-        version: 0.1.0
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-render
-          github-sha: 3f07823b7d9637327ffcf851221066de23f00cca
-          github-tag: main
+          github-sha: e241b257b8a21269408a2c452a7ede7860cd29cc
+          github-tag: chore/version-1.0
     - definition:
         name: map-weather
-        version: 0.1.1
+        version: 1.0.0
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-weather
-          github-sha: aad0dbdb404814be16feb6deeaca8c08ece8dd0d
-          github-tag: main
+          github-sha: 73278744271d4f91ad2b88a9087afee2a7be2b25
+          github-tag: chore/version-1.0
     - definition:
         name: timeprovider
         version: 0.1.0
@@ -1682,14 +1682,14 @@ extensions:
           location: module
     - definition:
         name: smooth-zoom
-        version: 1.0.4
+        version: 1.0.5
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/SmoothZoom
-          github-sha: cbd1dcbc3943b4b4c64bd625fe70c409e9cdc657
-          github-tag: main
+          url: Krarilotus/SmoothZoom
+          github-sha: 6fa2bcc58c9fdf25325817d213bcb5e6a43482d9
+          github-tag: chore/modules-1.0
           location: module
     - definition:
         name: themed-buildings
