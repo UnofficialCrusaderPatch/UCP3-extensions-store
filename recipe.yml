@@ -221,13 +221,13 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.9.3
+        version: 2.10.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c33740d93f0f55a67f0635b7c2df2051b84eef60
+          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.9.3
+        version: 1.10.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c33740d93f0f55a67f0635b7c2df2051b84eef60
+          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.9.3
+        version: 1.10.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c33740d93f0f55a67f0635b7c2df2051b84eef60
+          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.9.3
+        version: 1.10.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c33740d93f0f55a67f0635b7c2df2051b84eef60
+          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.18
+        version: 1.0.19
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
-          github-tag: release/2.9.2-candidate
+          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
+          github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.9.3
+        version: 1.10.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: c33740d93f0f55a67f0635b7c2df2051b84eef60
+          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -1682,13 +1682,13 @@ extensions:
           location: module
     - definition:
         name: smooth-zoom
-        version: 1.0.5
+        version: 1.0.6
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/SmoothZoom
-          github-sha: 6fa2bcc58c9fdf25325817d213bcb5e6a43482d9
+          github-sha: 27fde38734cd8451453d241fa6d5d3b0a77184b0
           github-tag: chore/modules-1.0
           location: module
     - definition:
