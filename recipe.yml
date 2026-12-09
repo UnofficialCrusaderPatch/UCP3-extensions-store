@@ -935,24 +935,24 @@ extensions:
           location: fixed-engineers-recommended
     - definition:
         name: aic-tactics-vanilla
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-aic-tactics
-          github-sha: 94a0d51c0b5d2f9262e75905dbeb208af45a2e90
+          github-sha: 276e395ff913fa933fde88d0a29560ed65294878
           github-tag: fix/patrol-stations
           location: aic-tactics-vanilla
     - definition:
         name: aic-tactics-recommended
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-aic-tactics
-          github-sha: 94a0d51c0b5d2f9262e75905dbeb208af45a2e90
+          github-sha: 276e395ff913fa933fde88d0a29560ed65294878
           github-tag: fix/patrol-stations
           location: aic-tactics-recommended
     - definition:
@@ -1492,13 +1492,13 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 1.0.1
+        version: 1.0.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-aic-tactics
-          github-sha: 94a0d51c0b5d2f9262e75905dbeb208af45a2e90
+          github-sha: 276e395ff913fa933fde88d0a29560ed65294878
           github-tag: fix/patrol-stations
     - definition:
         name: automarket
