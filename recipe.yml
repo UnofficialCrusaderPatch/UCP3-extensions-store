@@ -940,9 +940,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/extension-aic-tactics
-          github-sha: 276e395ff913fa933fde88d0a29560ed65294878
-          github-tag: fix/patrol-stations
+          url: UnofficialCrusaderPatch/extension-aic-tactics
+          github-sha: cdf8cf8290049e8c94d1e38941f93d503dec3db1
+          github-tag: main
           location: aic-tactics-vanilla
     - definition:
         name: aic-tactics-recommended
@@ -951,9 +951,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/extension-aic-tactics
-          github-sha: 276e395ff913fa933fde88d0a29560ed65294878
-          github-tag: fix/patrol-stations
+          url: UnofficialCrusaderPatch/extension-aic-tactics
+          github-sha: cdf8cf8290049e8c94d1e38941f93d503dec3db1
+          github-tag: main
           location: aic-tactics-recommended
     - definition:
         name: aivloader-vanilla
@@ -1497,9 +1497,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/extension-aic-tactics
-          github-sha: 276e395ff913fa933fde88d0a29560ed65294878
-          github-tag: fix/patrol-stations
+          url: UnofficialCrusaderPatch/extension-aic-tactics
+          github-sha: cdf8cf8290049e8c94d1e38941f93d503dec3db1
+          github-tag: main
     - definition:
         name: automarket
         version: 1.1.1
@@ -1687,9 +1687,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmoothZoom
-          github-sha: 27fde38734cd8451453d241fa6d5d3b0a77184b0
-          github-tag: chore/modules-1.0
+          url: Monsterfisch/SmoothZoom
+          github-sha: 1b900a32d809a5907cf310bb51ebca002619e42a
+          github-tag: main
           location: module
     - definition:
         name: themed-buildings
