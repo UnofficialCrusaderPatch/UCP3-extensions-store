@@ -210,101 +210,101 @@ extensions:
           github-tag: main
     - definition:
         name: ConqueringChristmas
-        version: 1.0.4
+        version: 1.0.5
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ConqueringChristmas_-Stronghold1_textures-with-snow-
-          github-sha: 35959515bee6d057901325253cdfed51f4c1b087
+          github-sha: b3c1cb3c5bc4960e9c74834de93c6f0ff6dcdfdb
           github-tag: chore/map-weather-1.0
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.10.1
+        version: 2.11.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
+          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
+        version: 1.0.21
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
+          github-tag: ucp3
+          location: ChristmasCalendar-AI
+    - definition:
+        name: ChristmasCalendar-Balance
+        version: 1.0.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
+          github-tag: ucp3
+          location: ChristmasCalendar-Balance
+    - definition:
+        name: ChristmasCalendar-Hard
+        version: 1.11.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
+          github-tag: ucp3
+          location: ChristmasCalendar-Hard
+    - definition:
+        name: ChristmasCalendar-Maps
+        version: 1.11.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
+          github-tag: ucp3
+          location: ChristmasCalendar-Maps
+    - definition:
+        name: ChristmasCalendar-Normal
+        version: 1.11.1
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ChristmasCalendar
+          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
+          github-tag: ucp3
+          location: ChristmasCalendar-Normal
+    - definition:
+        name: ChristmasCalendar-Settings
         version: 1.0.20
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: ff472c1b52a186956297896c70b8f00de52d79d6
-          github-tag: release/2.9.2-candidate
-          location: ChristmasCalendar-AI
-    - definition:
-        name: ChristmasCalendar-Balance
-        version: 1.0.0
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ChristmasCalendar
-          github-sha: 2c3a345d5de24bb0af473a765d58db21fe6e72d4
-          github-tag: ucp3
-          location: ChristmasCalendar-Balance
-    - definition:
-        name: ChristmasCalendar-Hard
-        version: 1.10.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ChristmasCalendar
-          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
-          github-tag: ucp3
-          location: ChristmasCalendar-Hard
-    - definition:
-        name: ChristmasCalendar-Maps
-        version: 1.10.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ChristmasCalendar
-          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
-          github-tag: ucp3
-          location: ChristmasCalendar-Maps
-    - definition:
-        name: ChristmasCalendar-Normal
-        version: 1.10.1
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ChristmasCalendar
-          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
-          github-tag: ucp3
-          location: ChristmasCalendar-Normal
-    - definition:
-        name: ChristmasCalendar-Settings
-        version: 1.0.19
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Krarilotus/ChristmasCalendar
-          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
+          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.10.1
+        version: 1.11.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: b0f8087dd0f70e0c7fd81341aacedd9eaf4a9d76
+          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -715,24 +715,24 @@ extensions:
           location: smarter-gatehouses-recommended
     - definition:
         name: smarter-pathing-vanilla
-        version: 1.0.7
+        version: 1.0.8
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/SmarterPathing
-          github-sha: d066846602faed812c544fe73d331e95fad2f3a4
+          github-sha: 40eb5c64690adf2e6adfc570e983dbbe77465e4d
           github-tag: chore/family-versions
           location: smarter-pathing-vanilla
     - definition:
         name: smarter-pathing-recommended
-        version: 1.0.7
+        version: 1.0.8
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/SmarterPathing
-          github-sha: d066846602faed812c544fe73d331e95fad2f3a4
+          github-sha: 40eb5c64690adf2e6adfc570e983dbbe77465e4d
           github-tag: chore/family-versions
           location: smarter-pathing-recommended
     - definition:
@@ -1649,14 +1649,14 @@ extensions:
           location: module
     - definition:
         name: smarter-pathing
-        version: 1.0.7
+        version: 1.0.8
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/SmarterPathing
-          github-sha: dc7d89ce90f3350656079bed83d744ce6a1e5b64
-          github-tag: main
+          url: Krarilotus/SmarterPathing
+          github-sha: 40eb5c64690adf2e6adfc570e983dbbe77465e4d
+          github-tag: chore/family-versions
           location: module
     - definition:
         name: smarter-recruits
