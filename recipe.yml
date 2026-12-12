@@ -221,24 +221,24 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.12.1
+        version: 2.13.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a4c53daf6d6958e1073f88f9618a01d8dc3221d9
+          github-sha: 995e147941a4e2645e36825fcd921a8b4b258828
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
         name: ChristmasCalendar-AI
-        version: 1.0.21
+        version: 1.0.22
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
+          github-sha: 995e147941a4e2645e36825fcd921a8b4b258828
           github-tag: ucp3
           location: ChristmasCalendar-AI
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.12.1
+        version: 1.13.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a4c53daf6d6958e1073f88f9618a01d8dc3221d9
+          github-sha: 995e147941a4e2645e36825fcd921a8b4b258828
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.12.1
+        version: 1.13.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a4c53daf6d6958e1073f88f9618a01d8dc3221d9
+          github-sha: 995e147941a4e2645e36825fcd921a8b4b258828
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.12.1
+        version: 1.13.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a4c53daf6d6958e1073f88f9618a01d8dc3221d9
+          github-sha: 995e147941a4e2645e36825fcd921a8b4b258828
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.20
+        version: 1.0.21
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 1ae9d05346f40a151eeae690de43b3cefa881675
+          github-sha: 995e147941a4e2645e36825fcd921a8b4b258828
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.12.1
+        version: 1.13.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: a4c53daf6d6958e1073f88f9618a01d8dc3221d9
+          github-sha: 995e147941a4e2645e36825fcd921a8b4b258828
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -825,46 +825,46 @@ extensions:
           location: map-editor-improvements-recommended
     - definition:
         name: audio-fixes-vanilla
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-audio-fixes
-          github-sha: b78e9f6dc7437f74072ea80af72ba08b08edc180
+          github-sha: 9cb0d00c1dfad83c60db6f0bd18a2edad37a34b8
           github-tag: chore/version-matches-family
           location: audio-fixes-vanilla
     - definition:
         name: audio-fixes-recommended
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-audio-fixes
-          github-sha: b78e9f6dc7437f74072ea80af72ba08b08edc180
+          github-sha: 9cb0d00c1dfad83c60db6f0bd18a2edad37a34b8
           github-tag: chore/version-matches-family
           location: audio-fixes-recommended
     - definition:
         name: interface-visual-fixes-vanilla
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-interface-visual-fixes
-          github-sha: 16809dad9a905d4d8a8592b5149797dd3b22260d
+          github-sha: 6a5357c7b459fb80316d3a9dd8c7473754a6d4ad
           github-tag: chore/version-matches-family
           location: interface-visual-fixes-vanilla
     - definition:
         name: interface-visual-fixes-recommended
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-interface-visual-fixes
-          github-sha: 16809dad9a905d4d8a8592b5149797dd3b22260d
+          github-sha: 6a5357c7b459fb80316d3a9dd8c7473754a6d4ad
           github-tag: chore/version-matches-family
           location: interface-visual-fixes-recommended
     - definition:
@@ -935,46 +935,46 @@ extensions:
           location: fixed-engineers-recommended
     - definition:
         name: aic-tactics-vanilla
-        version: 1.0.2
+        version: 1.0.3
         type: plugin
       contents:
         source:
           method: github
-          url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: cdf8cf8290049e8c94d1e38941f93d503dec3db1
-          github-tag: main
+          url: Krarilotus/extension-aic-tactics
+          github-sha: 4ba63a2116400843b6890d000ea580f8d7784e5d
+          github-tag: chore/preset-packaging-versions
           location: aic-tactics-vanilla
     - definition:
         name: aic-tactics-recommended
-        version: 1.0.2
+        version: 1.0.3
         type: plugin
       contents:
         source:
           method: github
-          url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: cdf8cf8290049e8c94d1e38941f93d503dec3db1
-          github-tag: main
+          url: Krarilotus/extension-aic-tactics
+          github-sha: 4ba63a2116400843b6890d000ea580f8d7784e5d
+          github-tag: chore/preset-packaging-versions
           location: aic-tactics-recommended
     - definition:
         name: aivloader-vanilla
-        version: 1.1.0
+        version: 1.1.1
         type: plugin
       contents:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-aivloader
-          github-sha: 754b4801440b606caf09580d10bbfc0ee4acfccc
+          github-sha: 45801da5181a1bd7d509fd4605d732a59b46a9b4
           github-tag: chore/family-versions
           location: aivloader-vanilla
     - definition:
         name: aivloader-recommended
-        version: 1.1.0
+        version: 1.1.1
         type: plugin
       contents:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-aivloader
-          github-sha: 754b4801440b606caf09580d10bbfc0ee4acfccc
+          github-sha: 45801da5181a1bd7d509fd4605d732a59b46a9b4
           github-tag: chore/family-versions
           location: aivloader-recommended
     - definition:
@@ -1197,14 +1197,14 @@ extensions:
           github-tag: main
     - definition:
         name: aivloader
-        version: 1.1.0
+        version: 1.1.1
         type: module
       contents:
         source:
           method: github
           url: UnofficialCrusaderPatch/extension-aivloader
-          github-sha: 1356bb739992fd6ff85cb3b4f15b775eda24bbda
-          github-tag: main
+          github-sha: 45801da5181a1bd7d509fd4605d732a59b46a9b4
+          github-tag: chore/family-versions
     - definition:
         name: files
         version: 1.5.1
@@ -1238,13 +1238,13 @@ extensions:
           rebuild-on-source-change: true
     - definition:
         name: interface-visual-fixes
-        version: 1.0.1
+        version: 1.0.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-interface-visual-fixes
-          github-sha: 16809dad9a905d4d8a8592b5149797dd3b22260d
+          github-sha: 6a5357c7b459fb80316d3a9dd8c7473754a6d4ad
           github-tag: chore/version-matches-family
     - definition:
         name: maploader
@@ -1431,13 +1431,13 @@ extensions:
           github-tag: chore/version-1.0
     - definition:
         name: audio-fixes
-        version: 1.0.1
+        version: 1.0.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-audio-fixes
-          github-sha: b78e9f6dc7437f74072ea80af72ba08b08edc180
+          github-sha: 9cb0d00c1dfad83c60db6f0bd18a2edad37a34b8
           github-tag: chore/version-matches-family
     - definition:
         name: steam-multiplayer
@@ -1492,14 +1492,14 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 1.0.2
+        version: 1.0.3
         type: module
       contents:
         source:
           method: github
-          url: UnofficialCrusaderPatch/extension-aic-tactics
-          github-sha: cdf8cf8290049e8c94d1e38941f93d503dec3db1
-          github-tag: main
+          url: Krarilotus/extension-aic-tactics
+          github-sha: 4ba63a2116400843b6890d000ea580f8d7784e5d
+          github-tag: chore/preset-packaging-versions
     - definition:
         name: automarket
         version: 1.1.1
