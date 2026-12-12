@@ -328,7 +328,7 @@ foreach ($extension in $extensionsToBeBuilt) {
     # Because GitHub checks out the whole repo, but we only want a subdirectory
     # We do this move statement to move the subfolder to the root folder.
     # However, before we do this, we have to clear the whole folder except the target folder
-    Get-ChildItem -Directory "$destination" | 
+    Get-ChildItem "$destination" | 
     # Select the items not equal to the target location
     Where-Object { $_.Name -ne $source.location } |
     # Remove them
