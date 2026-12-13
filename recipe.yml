@@ -1512,13 +1512,13 @@ extensions:
           github-tag: main
     - definition:
         name: ally-deliveries
-        version: 1.0.2
+        version: 1.0.3
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-ally-deliveries
-          github-sha: bb8e3dd61f963151deafa47bb1328909455a5c08
+          github-sha: 8a49adf3c15e2bb1e0ec4510b40af138a1871b52
           github-tag: main
     - definition:
         name: custom-projectiles
