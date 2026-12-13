@@ -803,25 +803,25 @@ extensions:
           location: themed-buildings-recommended
     - definition:
         name: map-editor-improvements-vanilla
-        version: 1.0.92
+        version: 1.0.112
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: 30082a0d0e8fc1d3b708d8881f5c033928a514ab
+          github-sha: 7e07f77f289b0a74dc0a15546ad4270a2c63acea
           github-tag: fix/keep-crests-zoom
           location: map-editor-improvements-vanilla
     - definition:
         name: map-editor-improvements-recommended
-        version: 1.0.93
+        version: 1.0.112
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: e58d3f1770a9f7b1ed3594c90634b140153601b7
-          github-tag: store/recommended-hotkeys-1.0
+          github-sha: 7e07f77f289b0a74dc0a15546ad4270a2c63acea
+          github-tag: fix/keep-crests-zoom
           location: map-editor-improvements-recommended
     - definition:
         name: audio-fixes-vanilla
@@ -1605,14 +1605,14 @@ extensions:
           location: module
     - definition:
         name: map-editor-improvements
-        version: 1.0.92
+        version: 1.0.112
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/MapEditorImprovements
-          github-sha: 4e92d6a7607f8fa47baae69be9150ba99668d83c
-          github-tag: main
+          url: Krarilotus/MapEditorImprovements
+          github-sha: 7e07f77f289b0a74dc0a15546ad4270a2c63acea
+          github-tag: fix/keep-crests-zoom
           location: module
     - definition:
         name: outpost-control
