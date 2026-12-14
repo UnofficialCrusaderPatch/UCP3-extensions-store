@@ -583,46 +583,46 @@ extensions:
 # Module families: each Vanilla root and its Recommended preset are pinned to the same commit.
     - definition:
         name: attack-move-vanilla
-        version: 1.0.4
+        version: 1.0.6
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/AttackMove
-          github-sha: 994a511686f373ce3157506cdbccae84ce6142cb
+          github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
           github-tag: chore/family-versions
           location: attack-move-vanilla
     - definition:
         name: attack-move-recommended
-        version: 1.0.4
+        version: 1.0.6
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/AttackMove
-          github-sha: 994a511686f373ce3157506cdbccae84ce6142cb
+          github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
           github-tag: chore/family-versions
           location: attack-move-recommended
     - definition:
         name: improved-siegeengines-vanilla
-        version: 1.0.40
+        version: 1.0.46
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ImprovedSiegeengines
-          github-sha: 5e7fdf0b8b019ac3eadc549d5dd3fc2158711c3e
+          github-sha: 4759a23d73203607571fc6466aff1a47702517d8
           github-tag: chore/family-versions
           location: improved-siegeengines-vanilla
     - definition:
         name: improved-siegeengines-recommended
-        version: 1.0.40
+        version: 1.0.46
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ImprovedSiegeengines
-          github-sha: 5e7fdf0b8b019ac3eadc549d5dd3fc2158711c3e
+          github-sha: 4759a23d73203607571fc6466aff1a47702517d8
           github-tag: chore/family-versions
           location: improved-siegeengines-recommended
     - definition:
@@ -759,24 +759,24 @@ extensions:
           location: smarter-recruits-recommended
     - definition:
         name: smarter-walls-vanilla
-        version: 1.0.26
+        version: 1.0.28
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/SmarterWalls
-          github-sha: c7405144c7604eb9adf73aae26be691559482b78
+          github-sha: 287747063821b6fba8ed566984ce199b45f464c0
           github-tag: chore/family-versions
           location: smarter-walls-vanilla
     - definition:
         name: smarter-walls-recommended
-        version: 1.0.26
+        version: 1.0.28
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/SmarterWalls
-          github-sha: c7405144c7604eb9adf73aae26be691559482b78
+          github-sha: 287747063821b6fba8ed566984ce199b45f464c0
           github-tag: chore/family-versions
           location: smarter-walls-recommended
     - definition:
@@ -1227,13 +1227,13 @@ extensions:
           github-tag: main
     - definition:
         name: graphicsApiReplacer
-        version: 1.3.0
+        version: 1.3.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp_graphicsApiReplacer
-          github-sha: 9ef51adedb026abad4a89bd8ba0109446be69c06
+          github-sha: 81b2cba94e8e7ea7e1106a2731921ec8afd0e037
           github-tag: perf/contiguous-frame-copy
           rebuild-on-source-change: true
     - definition:
@@ -1328,13 +1328,13 @@ extensions:
           github-tag: main
     - definition:
         name: custom-skirmish-trails
-        version: 1.6.4
+        version: 1.6.5
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-custom-skirmish-trails
-          github-sha: f0eb513b262dc7f5997b5d5c318af251ee9aef37
+          github-sha: e52c07d47608f16807d7ec52686174f75a29ed50
           github-tag: feat/trail-memory
     - definition:
         name: scenario-events
@@ -1572,25 +1572,25 @@ extensions:
           github-tag: main
     - definition:
         name: attack-move
-        version: 1.0.4
+        version: 1.0.6
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/AttackMove
-          github-sha: 4ba4cb64049aecd80062fd426b191ebffd2fd81c
-          github-tag: main
+          url: Krarilotus/AttackMove
+          github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
+          github-tag: chore/family-versions
           location: module
     - definition:
         name: improved-siegeengines
-        version: 1.0.40
+        version: 1.0.46
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/ImprovedSiegeengines
-          github-sha: b63d38ec5f3f091889e9458f691da2234954556e
-          github-tag: main
+          url: Krarilotus/ImprovedSiegeengines
+          github-sha: 4759a23d73203607571fc6466aff1a47702517d8
+          github-tag: chore/family-versions
           location: module
     - definition:
         name: improved-tunnelers
@@ -1671,25 +1671,25 @@ extensions:
           location: module
     - definition:
         name: smarter-walls
-        version: 1.0.26
+        version: 1.0.28
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/SmarterWalls
-          github-sha: cc0c890e3fc9e1887f047f830c1698c7e96b0565
-          github-tag: master
+          url: Krarilotus/SmarterWalls
+          github-sha: 287747063821b6fba8ed566984ce199b45f464c0
+          github-tag: chore/family-versions
           location: module
     - definition:
         name: smooth-zoom
-        version: 1.0.6
+        version: 1.0.11
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/SmoothZoom
-          github-sha: 1b900a32d809a5907cf310bb51ebca002619e42a
-          github-tag: main
+          url: Krarilotus/SmoothZoom
+          github-sha: 5cb414924c48ca75e9e96117c88c9f1ecf4b7f4b
+          github-tag: fix/ucp-standard-1.0.10
           location: module
     - definition:
         name: themed-buildings
