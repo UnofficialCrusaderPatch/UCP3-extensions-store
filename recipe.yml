@@ -809,7 +809,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: 7e07f77f289b0a74dc0a15546ad4270a2c63acea
+          github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
           github-tag: fix/keep-crests-zoom
           location: map-editor-improvements-vanilla
     - definition:
@@ -820,7 +820,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: 7e07f77f289b0a74dc0a15546ad4270a2c63acea
+          github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
           github-tag: fix/keep-crests-zoom
           location: map-editor-improvements-recommended
     - definition:
@@ -1611,7 +1611,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: 7e07f77f289b0a74dc0a15546ad4270a2c63acea
+          github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
           github-tag: fix/keep-crests-zoom
           location: module
     - definition:
