@@ -611,7 +611,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ImprovedSiegeengines
-          github-sha: 4759a23d73203607571fc6466aff1a47702517d8
+          github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
           github-tag: chore/family-versions
           location: improved-siegeengines-vanilla
     - definition:
@@ -622,7 +622,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ImprovedSiegeengines
-          github-sha: 4759a23d73203607571fc6466aff1a47702517d8
+          github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
           github-tag: chore/family-versions
           location: improved-siegeengines-recommended
     - definition:
@@ -765,7 +765,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/SmarterWalls
-          github-sha: 287747063821b6fba8ed566984ce199b45f464c0
+          github-sha: fff49d6930921ea8880a119726585586feb9174c
           github-tag: chore/family-versions
           location: smarter-walls-vanilla
     - definition:
@@ -776,7 +776,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/SmarterWalls
-          github-sha: 287747063821b6fba8ed566984ce199b45f464c0
+          github-sha: fff49d6930921ea8880a119726585586feb9174c
           github-tag: chore/family-versions
           location: smarter-walls-recommended
     - definition:
@@ -1589,7 +1589,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ImprovedSiegeengines
-          github-sha: 4759a23d73203607571fc6466aff1a47702517d8
+          github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
           github-tag: chore/family-versions
           location: module
     - definition:
@@ -1677,7 +1677,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/SmarterWalls
-          github-sha: 287747063821b6fba8ed566984ce199b45f464c0
+          github-sha: fff49d6930921ea8880a119726585586feb9174c
           github-tag: chore/family-versions
           location: module
     - definition:
@@ -1688,7 +1688,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/SmoothZoom
-          github-sha: 5cb414924c48ca75e9e96117c88c9f1ecf4b7f4b
+          github-sha: ba1120d7903f4ada662b698b332d4226668727b6
           github-tag: fix/ucp-standard-1.0.10
           location: module
     - definition:
