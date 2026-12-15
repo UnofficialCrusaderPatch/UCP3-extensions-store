@@ -227,7 +227,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: b4825b63dbce113020ab4d2e01b5cd830ce4be01
+          github-sha: 7a7dd6f2d8e5bff05727f6fbd3545f88d2e27ed5
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -260,7 +260,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: b4825b63dbce113020ab4d2e01b5cd830ce4be01
+          github-sha: 7a7dd6f2d8e5bff05727f6fbd3545f88d2e27ed5
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
@@ -271,7 +271,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: b4825b63dbce113020ab4d2e01b5cd830ce4be01
+          github-sha: 7a7dd6f2d8e5bff05727f6fbd3545f88d2e27ed5
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
@@ -282,18 +282,18 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: b4825b63dbce113020ab4d2e01b5cd830ce4be01
+          github-sha: 7a7dd6f2d8e5bff05727f6fbd3545f88d2e27ed5
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.25
+        version: 1.0.26
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 77b5e40822be01a6642dd54d60f30e832f560802
+          github-sha: 7a7dd6f2d8e5bff05727f6fbd3545f88d2e27ed5
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
@@ -304,7 +304,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: b4825b63dbce113020ab4d2e01b5cd830ce4be01
+          github-sha: 7a7dd6f2d8e5bff05727f6fbd3545f88d2e27ed5
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -1542,13 +1542,13 @@ extensions:
           github-tag: chore/version-1.0
     - definition:
         name: map-weather
-        version: 1.0.0
+        version: 1.0.4
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-weather
-          github-sha: 73278744271d4f91ad2b88a9087afee2a7be2b25
+          github-sha: 2a14c124b3f29fcaad7e89a6f1b2c11eaf65854e
           github-tag: chore/version-1.0
     - definition:
         name: timeprovider
