@@ -287,13 +287,13 @@ extensions:
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.26
+        version: 1.0.27
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 7a7dd6f2d8e5bff05727f6fbd3545f88d2e27ed5
+          github-sha: c9fc27e234bfdb52a486676c011196280f8edd65
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
@@ -1512,13 +1512,13 @@ extensions:
           github-tag: main
     - definition:
         name: ally-deliveries
-        version: 1.0.3
+        version: 1.0.4
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-ally-deliveries
-          github-sha: 8a49adf3c15e2bb1e0ec4510b40af138a1871b52
+          github-sha: 6e49309170ecd927748b3372555c86aad35681c2
           github-tag: main
     - definition:
         name: custom-projectiles
