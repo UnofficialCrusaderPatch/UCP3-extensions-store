@@ -215,9 +215,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ConqueringChristmas_-Stronghold1_textures-with-snow-
+          url: Monsterfisch/ConqueringChristmas_-Stronghold1_textures-with-snow-
           github-sha: b3c1cb3c5bc4960e9c74834de93c6f0ff6dcdfdb
-          github-tag: chore/map-weather-1.0
+          github-tag: main
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
@@ -309,13 +309,13 @@ extensions:
           location: ChristmasCalendar-Story
     - definition:
         name: ConqueringEurope
-        version: 1.0.1
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
           url: Monsterfisch/ConqueringEurope_-Stronghold1_textures-
-          github-sha: 5125cee3430756cfe2ec88a08b8acc813b6044e6
+          github-sha: 97a49e7a7f1d375c040eb51b643e8e55f3c33e59
           github-tag: main
     - definition:
         name: ConqueringArabia
@@ -588,9 +588,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/AttackMove
+          url: Monsterfisch/AttackMove
           github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
-          github-tag: chore/family-versions
+          github-tag: main
           location: attack-move-vanilla
     - definition:
         name: attack-move-recommended
@@ -599,9 +599,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/AttackMove
+          url: Monsterfisch/AttackMove
           github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
-          github-tag: chore/family-versions
+          github-tag: main
           location: attack-move-recommended
     - definition:
         name: improved-siegeengines-vanilla
@@ -610,9 +610,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedSiegeengines
+          url: Monsterfisch/ImprovedSiegeengines
           github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
-          github-tag: chore/family-versions
+          github-tag: main
           location: improved-siegeengines-vanilla
     - definition:
         name: improved-siegeengines-recommended
@@ -621,9 +621,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedSiegeengines
+          url: Monsterfisch/ImprovedSiegeengines
           github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
-          github-tag: chore/family-versions
+          github-tag: main
           location: improved-siegeengines-recommended
     - definition:
         name: improved-tunnelers-vanilla
@@ -632,9 +632,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedTunnelers
+          url: Monsterfisch/ImprovedTunnelers
           github-sha: 023714b67cbe8b17d9c5ae344292d9752e19b181
-          github-tag: chore/family-versions
+          github-tag: main
           location: improved-tunnelers-vanilla
     - definition:
         name: improved-tunnelers-recommended
@@ -643,9 +643,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedTunnelers
+          url: Monsterfisch/ImprovedTunnelers
           github-sha: 023714b67cbe8b17d9c5ae344292d9752e19b181
-          github-tag: chore/family-versions
+          github-tag: main
           location: improved-tunnelers-recommended
     - definition:
         name: outpost-control-vanilla
@@ -654,9 +654,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/OutpostControl
+          url: Monsterfisch/OutpostControl
           github-sha: 2618ff287b3fa17b043bc38c97e2cb9f303c61c4
-          github-tag: chore/family-versions
+          github-tag: master
           location: outpost-control-vanilla
     - definition:
         name: outpost-control-recommended
@@ -665,9 +665,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/OutpostControl
+          url: Monsterfisch/OutpostControl
           github-sha: 2618ff287b3fa17b043bc38c97e2cb9f303c61c4
-          github-tag: chore/family-versions
+          github-tag: master
           location: outpost-control-recommended
     - definition:
         name: smarter-buildings-vanilla
@@ -676,9 +676,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/smarter-buildings
+          url: Monsterfisch/smarter-buildings
           github-sha: c578e33aae02b68895a675ce854884ba2fa5d011
-          github-tag: chore/family-versions
+          github-tag: main
           location: smarter-buildings-vanilla
     - definition:
         name: smarter-buildings-recommended
@@ -687,9 +687,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/smarter-buildings
+          url: Monsterfisch/smarter-buildings
           github-sha: c578e33aae02b68895a675ce854884ba2fa5d011
-          github-tag: chore/family-versions
+          github-tag: main
           location: smarter-buildings-recommended
     - definition:
         name: smarter-gatehouses-vanilla
@@ -698,9 +698,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmarterGatehouses
+          url: Monsterfisch/SmarterGatehouses
           github-sha: 509689fd40dcf8f01027dc725f3fa55338d2662a
-          github-tag: chore/family-versions
+          github-tag: main
           location: smarter-gatehouses-vanilla
     - definition:
         name: smarter-gatehouses-recommended
@@ -709,9 +709,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmarterGatehouses
+          url: Monsterfisch/SmarterGatehouses
           github-sha: 509689fd40dcf8f01027dc725f3fa55338d2662a
-          github-tag: chore/family-versions
+          github-tag: main
           location: smarter-gatehouses-recommended
     - definition:
         name: smarter-pathing-vanilla
@@ -720,9 +720,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmarterPathing
+          url: Monsterfisch/SmarterPathing
           github-sha: 40eb5c64690adf2e6adfc570e983dbbe77465e4d
-          github-tag: chore/family-versions
+          github-tag: main
           location: smarter-pathing-vanilla
     - definition:
         name: smarter-pathing-recommended
@@ -731,9 +731,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmarterPathing
+          url: Monsterfisch/SmarterPathing
           github-sha: 40eb5c64690adf2e6adfc570e983dbbe77465e4d
-          github-tag: chore/family-versions
+          github-tag: main
           location: smarter-pathing-recommended
     - definition:
         name: smarter-recruits-vanilla
@@ -742,9 +742,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/smarter-recruits
+          url: Monsterfisch/smarter-recruits
           github-sha: 77326ba86cbec254f269b4fc4c0f311c5b899580
-          github-tag: chore/family-versions
+          github-tag: main
           location: smarter-recruits-vanilla
     - definition:
         name: smarter-recruits-recommended
@@ -753,9 +753,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/smarter-recruits
+          url: Monsterfisch/smarter-recruits
           github-sha: 77326ba86cbec254f269b4fc4c0f311c5b899580
-          github-tag: chore/family-versions
+          github-tag: main
           location: smarter-recruits-recommended
     - definition:
         name: smarter-walls-vanilla
@@ -764,9 +764,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmarterWalls
+          url: Monsterfisch/SmarterWalls
           github-sha: fff49d6930921ea8880a119726585586feb9174c
-          github-tag: chore/family-versions
+          github-tag: master
           location: smarter-walls-vanilla
     - definition:
         name: smarter-walls-recommended
@@ -775,9 +775,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmarterWalls
+          url: Monsterfisch/SmarterWalls
           github-sha: fff49d6930921ea8880a119726585586feb9174c
-          github-tag: chore/family-versions
+          github-tag: master
           location: smarter-walls-recommended
     - definition:
         name: themed-buildings-vanilla
@@ -786,9 +786,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ThemedBuildings
+          url: Monsterfisch/ThemedBuildings
           github-sha: a7e1e2506993ab327f3b34096f958b9f25cfd66a
-          github-tag: chore/family-versions
+          github-tag: master
           location: themed-buildings-vanilla
     - definition:
         name: themed-buildings-recommended
@@ -797,9 +797,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ThemedBuildings
+          url: Monsterfisch/ThemedBuildings
           github-sha: a7e1e2506993ab327f3b34096f958b9f25cfd66a
-          github-tag: chore/family-versions
+          github-tag: master
           location: themed-buildings-recommended
     - definition:
         name: map-editor-improvements-vanilla
@@ -808,9 +808,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/MapEditorImprovements
+          url: Monsterfisch/MapEditorImprovements
           github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
-          github-tag: fix/keep-crests-zoom
+          github-tag: main
           location: map-editor-improvements-vanilla
     - definition:
         name: map-editor-improvements-recommended
@@ -819,9 +819,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/MapEditorImprovements
+          url: Monsterfisch/MapEditorImprovements
           github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
-          github-tag: fix/keep-crests-zoom
+          github-tag: main
           location: map-editor-improvements-recommended
     - definition:
         name: audio-fixes-vanilla
@@ -1050,9 +1050,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/Stronghold_Crusader_Autosave
+          url: Monsterfisch/Stronghold_Crusader_Autosave
           github-sha: 8334ee040f3912801dd5d4bbb4175ce27b6fc5d3
-          github-tag: chore/family-versions
+          github-tag: main
           location: autosave-vanilla
     - definition:
         name: autosave-recommended
@@ -1061,9 +1061,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/Stronghold_Crusader_Autosave
+          url: Monsterfisch/Stronghold_Crusader_Autosave
           github-sha: 8334ee040f3912801dd5d4bbb4175ce27b6fc5d3
-          github-tag: chore/family-versions
+          github-tag: main
           location: autosave-recommended
 # Modules
     - definition:
@@ -1577,9 +1577,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/AttackMove
+          url: Monsterfisch/AttackMove
           github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
-          github-tag: chore/family-versions
+          github-tag: main
           location: module
     - definition:
         name: improved-siegeengines
@@ -1588,9 +1588,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/ImprovedSiegeengines
+          url: Monsterfisch/ImprovedSiegeengines
           github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
-          github-tag: chore/family-versions
+          github-tag: main
           location: module
     - definition:
         name: improved-tunnelers
@@ -1610,9 +1610,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/MapEditorImprovements
+          url: Monsterfisch/MapEditorImprovements
           github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
-          github-tag: fix/keep-crests-zoom
+          github-tag: main
           location: module
     - definition:
         name: outpost-control
@@ -1654,9 +1654,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmarterPathing
+          url: Monsterfisch/SmarterPathing
           github-sha: 40eb5c64690adf2e6adfc570e983dbbe77465e4d
-          github-tag: chore/family-versions
+          github-tag: main
           location: module
     - definition:
         name: smarter-recruits
@@ -1676,9 +1676,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmarterWalls
+          url: Monsterfisch/SmarterWalls
           github-sha: fff49d6930921ea8880a119726585586feb9174c
-          github-tag: chore/family-versions
+          github-tag: master
           location: module
     - definition:
         name: smooth-zoom
@@ -1687,9 +1687,9 @@ extensions:
       contents:
         source:
           method: github
-          url: Krarilotus/SmoothZoom
+          url: Monsterfisch/SmoothZoom
           github-sha: ba1120d7903f4ada662b698b332d4226668727b6
-          github-tag: fix/ucp-standard-1.0.10
+          github-tag: main
           location: module
     - definition:
         name: themed-buildings
