@@ -221,13 +221,13 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.20.2
+        version: 2.20.3
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 503e6557631718c109633d1569bf17fb99d0ebfb
+          github-sha: 7388e84577b260d71acac76eea7e58ceafe05d0a
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -254,35 +254,35 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.20.2
+        version: 1.20.3
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 503e6557631718c109633d1569bf17fb99d0ebfb
+          github-sha: 7388e84577b260d71acac76eea7e58ceafe05d0a
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.20.2
+        version: 1.20.3
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 503e6557631718c109633d1569bf17fb99d0ebfb
+          github-sha: 7388e84577b260d71acac76eea7e58ceafe05d0a
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.20.2
+        version: 1.20.3
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 503e6557631718c109633d1569bf17fb99d0ebfb
+          github-sha: 7388e84577b260d71acac76eea7e58ceafe05d0a
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
@@ -298,13 +298,13 @@ extensions:
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.20.2
+        version: 1.20.3
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 503e6557631718c109633d1569bf17fb99d0ebfb
+          github-sha: 7388e84577b260d71acac76eea7e58ceafe05d0a
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
