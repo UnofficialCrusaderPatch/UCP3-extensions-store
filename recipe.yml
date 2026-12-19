@@ -533,7 +533,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 3656214d649e793bac9ff5eabd0a3c927d7946d5
+          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
           github-tag: feat/true-minimap-colours
           location: ucp3-fixes
     - definition:
@@ -544,7 +544,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 3656214d649e793bac9ff5eabd0a3c927d7946d5
+          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
           github-tag: feat/true-minimap-colours
           location: scenario-settings-fix
     - definition:
@@ -1477,7 +1477,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 3656214d649e793bac9ff5eabd0a3c927d7946d5
+          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
           github-tag: feat/true-minimap-colours
           location: full-minimap
     - definition:
@@ -1488,7 +1488,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 3656214d649e793bac9ff5eabd0a3c927d7946d5
+          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
           github-tag: feat/true-minimap-colours
           location: true-minimap-colours
     - definition:
@@ -1499,7 +1499,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 3656214d649e793bac9ff5eabd0a3c927d7946d5
+          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
           github-tag: feat/true-minimap-colours
           location: true-minimap-colours-vanilla
     - definition:
@@ -1510,7 +1510,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: 3656214d649e793bac9ff5eabd0a3c927d7946d5
+          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
           github-tag: feat/true-minimap-colours
           location: true-minimap-colours-recommended
     - definition:
