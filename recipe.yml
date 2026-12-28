@@ -221,13 +221,13 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.20.5
+        version: 2.20.6
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 05620338549eaf324aa6ed587a374e498f342c52
+          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.20.5
+        version: 1.20.6
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 05620338549eaf324aa6ed587a374e498f342c52
+          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.20.5
+        version: 1.20.6
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 05620338549eaf324aa6ed587a374e498f342c52
+          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.20.5
+        version: 1.20.6
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 05620338549eaf324aa6ed587a374e498f342c52
+          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.28
+        version: 1.0.29
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 504b78b3c7f23972ddc31294fbac347dd5b40344
+          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.20.5
+        version: 1.20.6
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 05620338549eaf324aa6ed587a374e498f342c52
+          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -582,114 +582,180 @@ extensions:
           location: ucp3-recommended
 # Module families: each Vanilla root and its Recommended preset are pinned to the same commit.
     - definition:
-        name: attack-move-vanilla
-        version: 1.0.6
+        name: animal-colours-vanilla
+        version: 1.0.2
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/AttackMove
-          github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
-          github-tag: main
+          url: Krarilotus/AnimalColours
+          github-sha: 855997de98fb7f43a104a829a8fc39310787dc12
+          github-tag: chore/adopt-1.0.1
+          location: animal-colours-vanilla
+    - definition:
+        name: animal-colours-recommended
+        version: 1.0.2
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/AnimalColours
+          github-sha: 855997de98fb7f43a104a829a8fc39310787dc12
+          github-tag: chore/adopt-1.0.1
+          location: animal-colours-recommended
+    - definition:
+        name: attack-move-vanilla
+        version: 1.0.9
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/AttackMove
+          github-sha: 799a8076c10821e972b9d454ca77a1f930ff4be8
+          github-tag: chore/adopt-1.0.8
           location: attack-move-vanilla
     - definition:
         name: attack-move-recommended
-        version: 1.0.6
+        version: 1.0.9
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/AttackMove
-          github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
-          github-tag: main
+          url: Krarilotus/AttackMove
+          github-sha: 799a8076c10821e972b9d454ca77a1f930ff4be8
+          github-tag: chore/adopt-1.0.8
           location: attack-move-recommended
     - definition:
-        name: improved-siegeengines-vanilla
-        version: 1.0.46
+        name: building-overlays-vanilla
+        version: 1.1.18
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/ImprovedSiegeengines
-          github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
-          github-tag: main
+          url: Krarilotus/BuildingOverlays
+          github-sha: 30177c07c8bff19bfcfcbef043bde699da00a99c
+          github-tag: chore/adopt-1.1.17
+          location: building-overlays-vanilla
+    - definition:
+        name: building-overlays-recommended
+        version: 1.1.18
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/BuildingOverlays
+          github-sha: 30177c07c8bff19bfcfcbef043bde699da00a99c
+          github-tag: chore/adopt-1.1.17
+          location: building-overlays-recommended
+    - definition:
+        name: improved-siegeengines-vanilla
+        version: 1.0.50
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/ImprovedSiegeengines
+          github-sha: 9c822d4ede4b220d9848d41eb27a2174edac6675
+          github-tag: chore/adopt-1.0.49
           location: improved-siegeengines-vanilla
     - definition:
         name: improved-siegeengines-recommended
-        version: 1.0.46
+        version: 1.0.50
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/ImprovedSiegeengines
-          github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
-          github-tag: main
+          url: Krarilotus/ImprovedSiegeengines
+          github-sha: 9c822d4ede4b220d9848d41eb27a2174edac6675
+          github-tag: chore/adopt-1.0.49
           location: improved-siegeengines-recommended
     - definition:
         name: improved-tunnelers-vanilla
-        version: 1.7.17
+        version: 1.7.29
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/ImprovedTunnelers
-          github-sha: 023714b67cbe8b17d9c5ae344292d9752e19b181
-          github-tag: main
+          url: Krarilotus/ImprovedTunnelers
+          github-sha: f06fa3ecaf533b08b1142773be49277ed08838d6
+          github-tag: chore/adopt-1.7.28
           location: improved-tunnelers-vanilla
     - definition:
         name: improved-tunnelers-recommended
-        version: 1.7.17
+        version: 1.7.29
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/ImprovedTunnelers
-          github-sha: 023714b67cbe8b17d9c5ae344292d9752e19b181
-          github-tag: main
+          url: Krarilotus/ImprovedTunnelers
+          github-sha: f06fa3ecaf533b08b1142773be49277ed08838d6
+          github-tag: chore/adopt-1.7.28
           location: improved-tunnelers-recommended
     - definition:
-        name: outpost-control-vanilla
-        version: 1.0.23
+        name: moat-wading-vanilla
+        version: 1.0.20
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/OutpostControl
-          github-sha: 2618ff287b3fa17b043bc38c97e2cb9f303c61c4
-          github-tag: master
+          url: Krarilotus/MoatWading
+          github-sha: 3c117020e77f568fd72aa499ce9d5a409cfb953d
+          github-tag: chore/adopt-1.0.19
+          location: moat-wading-vanilla
+    - definition:
+        name: moat-wading-recommended
+        version: 1.0.20
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/MoatWading
+          github-sha: 3c117020e77f568fd72aa499ce9d5a409cfb953d
+          github-tag: chore/adopt-1.0.19
+          location: moat-wading-recommended
+    - definition:
+        name: outpost-control-vanilla
+        version: 1.0.29
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/OutpostControl
+          github-sha: 67af944b55088febe518e175ac8b5b893ea7ec72
+          github-tag: chore/adopt-1.0.28
           location: outpost-control-vanilla
     - definition:
         name: outpost-control-recommended
+        version: 1.0.29
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/OutpostControl
+          github-sha: 67af944b55088febe518e175ac8b5b893ea7ec72
+          github-tag: chore/adopt-1.0.28
+          location: outpost-control-recommended
+    - definition:
+        name: smarter-buildings-vanilla
         version: 1.0.23
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/OutpostControl
-          github-sha: 2618ff287b3fa17b043bc38c97e2cb9f303c61c4
-          github-tag: master
-          location: outpost-control-recommended
-    - definition:
-        name: smarter-buildings-vanilla
-        version: 1.0.15
-        type: plugin
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/smarter-buildings
-          github-sha: c578e33aae02b68895a675ce854884ba2fa5d011
-          github-tag: main
+          url: Krarilotus/smarter-buildings
+          github-sha: 18330d9c13f0a599c56962093cfad40a695154f3
+          github-tag: chore/adopt-1.0.22
           location: smarter-buildings-vanilla
     - definition:
         name: smarter-buildings-recommended
-        version: 1.0.15
+        version: 1.0.23
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/smarter-buildings
-          github-sha: c578e33aae02b68895a675ce854884ba2fa5d011
-          github-tag: main
+          url: Krarilotus/smarter-buildings
+          github-sha: 18330d9c13f0a599c56962093cfad40a695154f3
+          github-tag: chore/adopt-1.0.22
           location: smarter-buildings-recommended
     - definition:
         name: smarter-gatehouses-vanilla
@@ -737,48 +803,59 @@ extensions:
           location: smarter-pathing-recommended
     - definition:
         name: smarter-recruits-vanilla
-        version: 1.0.15
+        version: 1.0.19
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/smarter-recruits
-          github-sha: 77326ba86cbec254f269b4fc4c0f311c5b899580
-          github-tag: main
+          url: Krarilotus/smarter-recruits
+          github-sha: f3bbcfe510de6ab302fd0a24ffc176fea8c5e818
+          github-tag: chore/adopt-1.0.18
           location: smarter-recruits-vanilla
     - definition:
         name: smarter-recruits-recommended
-        version: 1.0.15
+        version: 1.0.19
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/smarter-recruits
-          github-sha: 77326ba86cbec254f269b4fc4c0f311c5b899580
-          github-tag: main
+          url: Krarilotus/smarter-recruits
+          github-sha: f3bbcfe510de6ab302fd0a24ffc176fea8c5e818
+          github-tag: chore/adopt-1.0.18
           location: smarter-recruits-recommended
     - definition:
         name: smarter-walls-vanilla
-        version: 1.0.28
+        version: 1.0.31
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/SmarterWalls
-          github-sha: fff49d6930921ea8880a119726585586feb9174c
-          github-tag: master
+          url: Krarilotus/SmarterWalls
+          github-sha: 02995b7cbe81e51ed8c58e703fddd6e704d1591d
+          github-tag: chore/adopt-1.0.30
           location: smarter-walls-vanilla
     - definition:
         name: smarter-walls-recommended
-        version: 1.0.28
+        version: 1.0.31
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/SmarterWalls
-          github-sha: fff49d6930921ea8880a119726585586feb9174c
-          github-tag: master
+          url: Krarilotus/SmarterWalls
+          github-sha: 02995b7cbe81e51ed8c58e703fddd6e704d1591d
+          github-tag: chore/adopt-1.0.30
           location: smarter-walls-recommended
+    - definition:
+        name: smooth-zoom-recommended
+        version: 1.0.14
+        type: plugin
+      contents:
+        source:
+          method: github
+          url: Krarilotus/SmoothZoom
+          github-sha: f1527e43e27769823906dfe71c9eb41339329211
+          github-tag: chore/adopt-1.0.13
+          location: smooth-zoom-recommended
     - definition:
         name: themed-buildings-vanilla
         version: 1.0.6
@@ -803,25 +880,25 @@ extensions:
           location: themed-buildings-recommended
     - definition:
         name: map-editor-improvements-vanilla
-        version: 1.0.112
+        version: 1.0.157
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/MapEditorImprovements
-          github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
-          github-tag: main
+          url: Krarilotus/MapEditorImprovements
+          github-sha: a2121ec21820fc35564c23ef4d5960b229d92c7d
+          github-tag: chore/adopt-1.0.156
           location: map-editor-improvements-vanilla
     - definition:
         name: map-editor-improvements-recommended
-        version: 1.0.112
+        version: 1.0.157
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/MapEditorImprovements
-          github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
-          github-tag: main
+          url: Krarilotus/MapEditorImprovements
+          github-sha: a2121ec21820fc35564c23ef4d5960b229d92c7d
+          github-tag: chore/adopt-1.0.156
           location: map-editor-improvements-recommended
     - definition:
         name: audio-fixes-vanilla
@@ -1482,35 +1559,35 @@ extensions:
           location: full-minimap
     - definition:
         name: true-minimap-colours
-        version: 1.1.0
+        version: 1.1.1
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
+          github-sha: f610280f6b864598a5cf9c3fd59b87dc12973e1d
           github-tag: feat/true-minimap-colours
           location: true-minimap-colours
     - definition:
         name: true-minimap-colours-vanilla
-        version: 1.1.0
+        version: 1.1.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
+          github-sha: f610280f6b864598a5cf9c3fd59b87dc12973e1d
           github-tag: feat/true-minimap-colours
           location: true-minimap-colours-vanilla
     - definition:
         name: true-minimap-colours-recommended
-        version: 1.1.0
+        version: 1.1.1
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ucp3-fixes
-          github-sha: bc4cd89b3d5e42ac0692ab02361ccad990a19a22
+          github-sha: f610280f6b864598a5cf9c3fd59b87dc12973e1d
           github-tag: feat/true-minimap-colours
           location: true-minimap-colours-recommended
     - definition:
@@ -1555,34 +1632,34 @@ extensions:
           github-tag: main
     - definition:
         name: custom-projectiles
-        version: 1.8.26
+        version: 1.8.32
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-projectileModifier
-          github-sha: 166b689f2f6e553becd3000a291370d92d816a8a
-          github-tag: main
+          github-sha: 9e829ebf6c111b901718796ae6d7ed15036fd452
+          github-tag: chore/adopt-1.8.31
     - definition:
         name: map-render
-        version: 1.0.1
+        version: 1.0.2
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-render
-          github-sha: 76dc6a5041458eddae7bcddc6df19665936fe921
-          github-tag: chore/version-1.0
+          github-sha: 34ab44cb44a77a88adaa78c7b2fb1c17754d442a
+          github-tag: chore/remove-screen-layer
     - definition:
         name: map-weather
-        version: 1.0.4
+        version: 1.0.61
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-weather
-          github-sha: 2a14c124b3f29fcaad7e89a6f1b2c11eaf65854e
-          github-tag: chore/version-1.0
+          github-sha: ecbe91d307eafc79135580161994fff104fbb08c
+          github-tag: chore/adopt-1.0.60
     - definition:
         name: timeprovider
         version: 0.1.0
@@ -1604,70 +1681,103 @@ extensions:
           github-sha: 6904da955c19d11022344c5fd96fb9e66ac5b3f1
           github-tag: main
     - definition:
-        name: attack-move
-        version: 1.0.6
+        name: animal-colours
+        version: 1.0.2
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/AttackMove
-          github-sha: 8990a0dee19602b60f4441a474c9da7aca7376d6
-          github-tag: main
+          url: Krarilotus/AnimalColours
+          github-sha: 855997de98fb7f43a104a829a8fc39310787dc12
+          github-tag: chore/adopt-1.0.1
+          location: module
+    - definition:
+        name: attack-move
+        version: 1.0.9
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/AttackMove
+          github-sha: 799a8076c10821e972b9d454ca77a1f930ff4be8
+          github-tag: chore/adopt-1.0.8
+          location: module
+    - definition:
+        name: building-overlays
+        version: 1.1.18
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/BuildingOverlays
+          github-sha: 30177c07c8bff19bfcfcbef043bde699da00a99c
+          github-tag: chore/adopt-1.1.17
           location: module
     - definition:
         name: improved-siegeengines
-        version: 1.0.46
+        version: 1.0.50
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/ImprovedSiegeengines
-          github-sha: 9e1aac10e525d095cc47a84f93890221412fffd5
-          github-tag: main
+          url: Krarilotus/ImprovedSiegeengines
+          github-sha: 9c822d4ede4b220d9848d41eb27a2174edac6675
+          github-tag: chore/adopt-1.0.49
           location: module
     - definition:
         name: improved-tunnelers
-        version: 1.7.17
+        version: 1.7.29
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/ImprovedTunnelers
-          github-sha: 58e7dd74f8b965a7796562744029133e4708bc25
-          github-tag: main
+          url: Krarilotus/ImprovedTunnelers
+          github-sha: f06fa3ecaf533b08b1142773be49277ed08838d6
+          github-tag: chore/adopt-1.7.28
           location: module
     - definition:
         name: map-editor-improvements
-        version: 1.0.112
+        version: 1.0.157
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/MapEditorImprovements
-          github-sha: 9e104782612e5395f6631f5528a3a1c4d1c59382
-          github-tag: main
+          url: Krarilotus/MapEditorImprovements
+          github-sha: a2121ec21820fc35564c23ef4d5960b229d92c7d
+          github-tag: chore/adopt-1.0.156
+          location: module
+    - definition:
+        name: moat-wading
+        version: 1.0.20
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/MoatWading
+          github-sha: 3c117020e77f568fd72aa499ce9d5a409cfb953d
+          github-tag: chore/adopt-1.0.19
           location: module
     - definition:
         name: outpost-control
+        version: 1.0.29
+        type: module
+      contents:
+        source:
+          method: github
+          url: Krarilotus/OutpostControl
+          github-sha: 67af944b55088febe518e175ac8b5b893ea7ec72
+          github-tag: chore/adopt-1.0.28
+          location: module
+    - definition:
+        name: smarter-buildings
         version: 1.0.23
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/OutpostControl
-          github-sha: 3a7f76b3514535043ed6d20aed47a7ddf7c98e3a
-          github-tag: master
-          location: module
-    - definition:
-        name: smarter-buildings
-        version: 1.0.15
-        type: module
-      contents:
-        source:
-          method: github
-          url: Monsterfisch/smarter-buildings
-          github-sha: a3582f85ddeb7a5e6b25efe8b989ed1a96eb2c7f
-          github-tag: main
+          url: Krarilotus/smarter-buildings
+          github-sha: 18330d9c13f0a599c56962093cfad40a695154f3
+          github-tag: chore/adopt-1.0.22
           location: module
     - definition:
         name: smarter-gatehouses
@@ -1693,36 +1803,36 @@ extensions:
           location: module
     - definition:
         name: smarter-recruits
-        version: 1.0.15
+        version: 1.0.19
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/smarter-recruits
-          github-sha: c98c13b7790d1049b74242783ca115ecdc2e8291
-          github-tag: main
+          url: Krarilotus/smarter-recruits
+          github-sha: f3bbcfe510de6ab302fd0a24ffc176fea8c5e818
+          github-tag: chore/adopt-1.0.18
           location: module
     - definition:
         name: smarter-walls
-        version: 1.0.28
+        version: 1.0.31
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/SmarterWalls
-          github-sha: fff49d6930921ea8880a119726585586feb9174c
-          github-tag: master
+          url: Krarilotus/SmarterWalls
+          github-sha: 02995b7cbe81e51ed8c58e703fddd6e704d1591d
+          github-tag: chore/adopt-1.0.30
           location: module
     - definition:
         name: smooth-zoom
-        version: 1.0.11
+        version: 1.0.14
         type: module
       contents:
         source:
           method: github
-          url: Monsterfisch/SmoothZoom
-          github-sha: ba1120d7903f4ada662b698b332d4226668727b6
-          github-tag: main
+          url: Krarilotus/SmoothZoom
+          github-sha: f1527e43e27769823906dfe71c9eb41339329211
+          github-tag: chore/adopt-1.0.13
           location: module
     - definition:
         name: themed-buildings
