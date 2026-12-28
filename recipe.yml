@@ -1658,7 +1658,7 @@ extensions:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-weather
-          github-sha: ecbe91d307eafc79135580161994fff104fbb08c
+          github-sha: b0ed79ddfade18028c712155a8b2f2215f826b98
           github-tag: chore/adopt-1.0.60
     - definition:
         name: timeprovider
