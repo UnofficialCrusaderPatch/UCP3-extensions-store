@@ -693,24 +693,24 @@ extensions:
           location: improved-tunnelers-recommended
     - definition:
         name: moat-wading-vanilla
-        version: 1.0.20
+        version: 1.0.21
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/MoatWading
-          github-sha: 3c117020e77f568fd72aa499ce9d5a409cfb953d
+          github-sha: df9d6630a9885595854eceed8b0c0b5998d14905
           github-tag: chore/adopt-1.0.19
           location: moat-wading-vanilla
     - definition:
         name: moat-wading-recommended
-        version: 1.0.20
+        version: 1.0.21
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/MoatWading
-          github-sha: 3c117020e77f568fd72aa499ce9d5a409cfb953d
+          github-sha: df9d6630a9885595854eceed8b0c0b5998d14905
           github-tag: chore/adopt-1.0.19
           location: moat-wading-recommended
     - definition:
@@ -1012,25 +1012,25 @@ extensions:
           location: fixed-engineers-recommended
     - definition:
         name: aic-tactics-vanilla
-        version: 1.0.3
+        version: 1.0.4
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-aic-tactics
-          github-sha: 4ba63a2116400843b6890d000ea580f8d7784e5d
-          github-tag: chore/preset-packaging-versions
+          github-sha: c37b1468411a624fedbd9d3758b01df9b145e688
+          github-tag: feat/moat-walls
           location: aic-tactics-vanilla
     - definition:
         name: aic-tactics-recommended
-        version: 1.0.3
+        version: 1.0.4
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/extension-aic-tactics
-          github-sha: 4ba63a2116400843b6890d000ea580f8d7784e5d
-          github-tag: chore/preset-packaging-versions
+          github-sha: c37b1468411a624fedbd9d3758b01df9b145e688
+          github-tag: feat/moat-walls
           location: aic-tactics-recommended
     - definition:
         name: aivloader-vanilla
@@ -1602,14 +1602,14 @@ extensions:
           github-tag: main
     - definition:
         name: aic-tactics
-        version: 1.0.3
+        version: 1.0.4
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/extension-aic-tactics
-          github-sha: 4ba63a2116400843b6890d000ea580f8d7784e5d
-          github-tag: chore/preset-packaging-versions
+          github-sha: c37b1468411a624fedbd9d3758b01df9b145e688
+          github-tag: feat/moat-walls
     - definition:
         name: automarket
         version: 1.1.1
@@ -1748,13 +1748,13 @@ extensions:
           location: module
     - definition:
         name: moat-wading
-        version: 1.0.20
+        version: 1.0.21
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/MoatWading
-          github-sha: 3c117020e77f568fd72aa499ce9d5a409cfb953d
+          github-sha: df9d6630a9885595854eceed8b0c0b5998d14905
           github-tag: chore/adopt-1.0.19
           location: module
     - definition:
