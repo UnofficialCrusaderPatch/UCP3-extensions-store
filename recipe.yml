@@ -100,14 +100,14 @@ extensions:
           github-tag: main
     - definition:
         name: Vanilla-Retraced-Unlocked
-        version: 1.0.2
+        version: 1.1.0
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/Vanilla-Retraced
-          github-sha: 5aea02a5987bef1759e3df50c7bec86084ee7496
-          github-tag: main
+          github-sha: 8401684682b92f83b1cda654aec0889c27c8c6ed
+          github-tag: feat/conquering-arabia
     - definition:
         name: ucp2-ai-files
         version: 2.15.1
@@ -319,14 +319,14 @@ extensions:
           github-tag: main
     - definition:
         name: ConqueringArabia
-        version: 1.0.4
+        version: 1.0.28
         type: plugin
       contents:
         source:
           method: github
-          url: Monsterfisch/ConqueringArabia_-fixed_updated_StrongholdCrusader_texture-
-          github-sha: ed1d0ee6550bd99e85f442d5f820c515032ce029
-          github-tag: main
+          url: Krarilotus/ConqueringArabia_-fixed_updated_StrongholdCrusader_texture-
+          github-sha: 893e503fb9f038fb6abf7ea2cf1fb11ed1618a45
+          github-tag: feat/weather-description
     - definition:
         name: Kirito-Kun
         version: 1.0.0
@@ -1528,14 +1528,14 @@ extensions:
           github-tag: main
     - definition:
         name: recorder
-        version: 0.52.2
+        version: 0.52.3
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp_recorder
-          github-sha: f9ed839ad2cf3a3acee4270c9ee353e9e70d058a
-          github-tag: main
+          github-sha: 11306bb8a97df8477b311d029c4e834f5ae0fda2
+          github-tag: fix/seek-unsaved-state
     - definition:
         name: custom-hotkeys
         version: 1.0.0
