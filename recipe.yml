@@ -221,13 +221,13 @@ extensions:
 # A Crusader's Christmas: all eight plugins are pinned to the same ucp3 commit.
     - definition:
         name: ChristmasCalendar
-        version: 2.20.6
+        version: 2.20.7
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
+          github-sha: 0faf4c9bcd2804184c5e7ee009a17a9b47b6deb7
           github-tag: ucp3
           location: ChristmasCalendar
     - definition:
@@ -254,57 +254,57 @@ extensions:
           location: ChristmasCalendar-Balance
     - definition:
         name: ChristmasCalendar-Hard
-        version: 1.20.6
+        version: 1.20.7
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
+          github-sha: 0faf4c9bcd2804184c5e7ee009a17a9b47b6deb7
           github-tag: ucp3
           location: ChristmasCalendar-Hard
     - definition:
         name: ChristmasCalendar-Maps
-        version: 1.20.6
+        version: 1.20.7
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
+          github-sha: 0faf4c9bcd2804184c5e7ee009a17a9b47b6deb7
           github-tag: ucp3
           location: ChristmasCalendar-Maps
     - definition:
         name: ChristmasCalendar-Normal
-        version: 1.20.6
+        version: 1.20.7
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
+          github-sha: 0faf4c9bcd2804184c5e7ee009a17a9b47b6deb7
           github-tag: ucp3
           location: ChristmasCalendar-Normal
     - definition:
         name: ChristmasCalendar-Settings
-        version: 1.0.29
+        version: 1.0.30
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
+          github-sha: 0faf4c9bcd2804184c5e7ee009a17a9b47b6deb7
           github-tag: ucp3
           location: ChristmasCalendar-Settings
     - definition:
         name: ChristmasCalendar-Story
-        version: 1.20.6
+        version: 1.20.7
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/ChristmasCalendar
-          github-sha: 312d5c6af370dafa6fa8cb2e5cbf4e44ee89265f
+          github-sha: 0faf4c9bcd2804184c5e7ee009a17a9b47b6deb7
           github-tag: ucp3
           location: ChristmasCalendar-Story
     - definition:
@@ -880,24 +880,24 @@ extensions:
           location: themed-buildings-recommended
     - definition:
         name: map-editor-improvements-vanilla
-        version: 1.0.157
+        version: 1.0.158
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: a2121ec21820fc35564c23ef4d5960b229d92c7d
+          github-sha: 3fab3035e7a4178dafd724bb6e474823fecee76c
           github-tag: chore/adopt-1.0.156
           location: map-editor-improvements-vanilla
     - definition:
         name: map-editor-improvements-recommended
-        version: 1.0.157
+        version: 1.0.158
         type: plugin
       contents:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: a2121ec21820fc35564c23ef4d5960b229d92c7d
+          github-sha: 3fab3035e7a4178dafd724bb6e474823fecee76c
           github-tag: chore/adopt-1.0.156
           location: map-editor-improvements-recommended
     - definition:
@@ -1652,13 +1652,13 @@ extensions:
           github-tag: chore/remove-screen-layer
     - definition:
         name: map-weather
-        version: 1.0.61
+        version: 1.0.62
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/ucp-extension-map-weather
-          github-sha: b0ed79ddfade18028c712155a8b2f2215f826b98
+          github-sha: b7dea85e993ffa9810dae7a7486e92aae2bc5c40
           github-tag: chore/adopt-1.0.60
     - definition:
         name: timeprovider
@@ -1737,13 +1737,13 @@ extensions:
           location: module
     - definition:
         name: map-editor-improvements
-        version: 1.0.157
+        version: 1.0.158
         type: module
       contents:
         source:
           method: github
           url: Krarilotus/MapEditorImprovements
-          github-sha: a2121ec21820fc35564c23ef4d5960b229d92c7d
+          github-sha: 3fab3035e7a4178dafd724bb6e474823fecee76c
           github-tag: chore/adopt-1.0.156
           location: module
     - definition:
